@@ -68,6 +68,13 @@
     <image:image><image:loc>https://operation.tw/images/posts/post-461.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://operation.tw/post/462/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://operation.tw/images/posts/post-462.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://operation.tw/post/460/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<title>AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護 | 操作一下</title>
+<meta name="description" content="AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。">
+<link rel="canonical" href="https://operation.tw/post/462/">
+<link rel="alternate" type="text/markdown" href="https://operation.tw/post/462/index.md" title="Markdown 版本（給 AI 與閱讀器）">
+<meta property="og:type"        content="article">
+<meta property="og:title"       content="AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護">
+<meta property="og:description" content="AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。">
+<meta property="og:url"         content="https://operation.tw/post/462/">
+<meta property="og:image"       content="https://operation.tw/images/posts/post-462.jpg">
+<meta property="og:locale"      content="zh_TW">
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:title"       content="AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護">
+<meta name="twitter:description" content="AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。">
+<meta name="twitter:image"       content="https://operation.tw/images/posts/post-462.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://operation.tw/post/462/","headline":"AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護","description":"AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Person","@id":"https://operation.tw/about/#person","name":"Jin","url":"https://operation.tw/about/","sameAs":["https://www.instagram.com/operation.tw/","https://www.threads.net/@operation.tw","https://www.youtube.com/@操作一下","https://podcasts.apple.com/tw/podcast/id1620760720","https://open.spotify.com/show/0PV8lmSxw1f7y0n6mZGSPl"]},"publisher":{"@type":"Organization","@id":"https://operation.tw/#organization","name":"操作一下","url":"https://operation.tw","logo":{"@type":"ImageObject","url":"https://operation.tw/logo.jpg","width":512,"height":512}},"url":"https://operation.tw/post/462/","mainEntityOfPage":{"@type":"WebPage","@id":"https://operation.tw/post/462/"},"isPartOf":{"@type":"WebSite","@id":"https://operation.tw/#website","name":"操作一下","url":"https://operation.tw"},"articleSection":"資安","image":"https://operation.tw/images/posts/post-462.jpg","keywords":"資安, Podcast, 操作一下","inLanguage":"zh-TW","encoding":{"@type":"MediaObject","encodingFormat":"text/markdown","contentUrl":"https://operation.tw/post/462/index.md"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://operation.tw/"},{"@type":"ListItem","position":2,"name":"資安","item":"https://operation.tw/category/%E8%B3%87%E5%AE%89/"},{"@type":"ListItem","position":3,"name":"AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護","item":"https://operation.tw/post/462/"}]},{"@type":"FAQPage","@id":"https://operation.tw/post/462/#faq","mainEntity":[{"@type":"Question","name":"AI 代理自動執行工作時出錯要負什麼責任？","acceptedAnswer":{"@type":"Answer","text":"責任歸屬取決於你如何設定代理的權限與監控機制。如果企業配置了最小權限原則並定期稽核代理行為，出錯損失會被限制在預設的範圍內；如果沒有防護，代理可能造成遠超預期的損害，企業負完全責任。這就是為什麼資安治理成了 AI 代理上線前的必備條件。"}},{"@type":"Question","name":"Nitro 沙盒、Azure Gateway、Mistral 監控這些工具企業要全部買嗎？","acceptedAnswer":{"@type":"Answer","text":"不一定。如果你只用亞馬遜 AWS 生態，Nitro 沙盒內建；如果主要在微軟 Azure，Gateway 是標準配置；如果選 Mistral 代理，監控與稽核已包含。企業應根據現有基礎設施與風險等級選擇，但「不能沒有防護」是底線。"}},{"@type":"Question","name":"為什麼 AI 代理的安全與傳統軟體安全不同？","acceptedAnswer":{"@type":"Answer","text":"傳統軟體的行為是預先寫死的；AI 代理的行為是動態學習的，可能在你沒預料的情況下走偏。而且代理有自主執行能力——它不只是處理資料，還能發起真實世界的動作（轉帳、下訂單、改系統）。這導致出錯的速度與規模都遠超預期，所以需要隔離、權限、監控與稽核這四層實時防護。"}}]},{"@type":"PodcastEpisode","@id":"https://operation.tw/post/462/#episode","name":"AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護","url":"https://operation.tw/post/462/","datePublished":"2026-12-01","description":"AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。","image":"https://operation.tw/images/posts/post-462.jpg","partOfSeries":{"@type":"PodcastSeries","name":"操作一下","url":"https://open.spotify.com/show/0PV8lmSxw1f7y0n6mZGSPl"},"episodeNumber":68,"duration":"PT18M","associatedMedia":{"@type":"MediaObject","contentUrl":"https://track.fstry.me/p/OZJIbwAypzp810EmpeOVg/rss.soundon.fm/rssf/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/feedurl/ac853b44-c7d9-421e-a9ec-bb5ca51f5352/rssFileVip.mp3?timestamp=1796166627792","encodingFormat":"audio/mpeg"}}]}</script>
+<link rel="stylesheet" href="/theme.css?v=6fe15ca5">
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "81a9db35d0634ee983873f7de67c6c4f"}'></script>
+</head>
+<body class="st" data-post-id="462">
+<a class="skip-link" href="#main">跳到主要內容</a>
+<header class="st-nav"><div class="st-shell">
+  <a class="st-logo" href="/"><img src="/logo-72.webp" width="32" height="32" alt="">操作一下</a>
+  <nav class="st-links" aria-label="主選單"><a href="/category/AI/">AI</a><a href="/category/%E9%9B%B2%E7%AB%AF/">Cloud</a><a href="/category/%E8%B3%87%E5%AE%89/" aria-current="page">Cyber Security</a><a href="/category/%E9%96%B1%E8%AE%80/">閱讀</a><a href="/category/%E6%88%90%E9%95%B7/">成長</a><a href="/podcast.html">Podcast</a></nav>
+  <div class="st-right"><form class="st-search" action="/search/" method="get" role="search"><label class="sr-only" for="st-q">搜尋文章與 Podcast</label><input id="st-q" name="q" type="search" placeholder="搜尋文章、單集…" autocomplete="off" enterkeyhint="search"></form><a class="st-cta" href="/#newsletter">訂閱電子報</a></div>
+  <details class="st-menu">
+    <summary aria-label="開啟選單"><span></span><span></span><span></span></summary>
+    <div class="st-menu-panel">
+      <form class="st-search" action="/search/" method="get" role="search"><label class="sr-only" for="st-q-m">搜尋文章與 Podcast</label><input id="st-q-m" name="q" type="search" placeholder="搜尋文章、單集…" autocomplete="off" enterkeyhint="search"></form>
+      <p class="st-menu-h">主題</p>
+      <nav aria-label="主題"><a href="/category/AI/">AI</a><a href="/category/%E9%9B%B2%E7%AB%AF/">Cloud</a><a href="/category/%E8%B3%87%E5%AE%89/" aria-current="page">Cyber Security</a><a href="/category/%E9%96%B1%E8%AE%80/">閱讀</a><a href="/category/%E6%88%90%E9%95%B7/">成長</a></nav>
+      <p class="st-menu-h">更多</p>
+      <nav aria-label="更多"><a href="/podcast.html">Podcast 所有單集</a><a href="/faq/">常見問題</a><a href="/glossary/">科技術語庫</a><a href="/about/">關於 Jin</a></nav>
+      <a class="st-cta st-cta-block" href="/#newsletter">訂閱電子報</a>
+    </div>
+  </details>
+</div></header>
+<main id="main" class="st-narrow st-post">
+  <nav class="st-crumb" aria-label="麵包屑"><a href="/">操作一下</a> › <a href="/category/%E8%B3%87%E5%AE%89/">資安</a></nav>
+  <article>
+    <div class="badge" style="color:#ff6b9a;background:#ff6b9a1a"><img src="/images/brand/topic-security.svg" alt="" width="20" height="20">資安</div>
+    <h1>AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護</h1>
+    <div class="byline">作者 <a href="/about/" rel="author">Jin</a> · <time datetime="2026-12-01">2026-12-01</time><span id="pv"></span></div>
+    <picture><source type="image/webp" srcset="https://operation.tw/images/posts/post-462.webp"><img class="cover" src="https://operation.tw/images/posts/post-462.jpg" alt="AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護" width="1200" height="630"></picture>
+    <div class="excerpt"><p>AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。</p></div>
+    <aside class="st-listen" aria-label="收聽這一集"><span>🎧 這篇整理自 Podcast<strong>AI68_雲端操作｜替 AI 代理繫上安全帶：AWS re:Invent 2026 的信任大秀</strong></span><span class="st-listen-btns"><a class="pf pf-apple" href="https://podcasts.apple.com/tw/podcast/id1620760720?i=1000805146496" target="_blank" rel="noopener">Apple Podcasts</a><a class="pf pf-spotify" href="https://open.spotify.com/episode/1TUc0Gp0ckYVsjhDRd4QL2" target="_blank" rel="noopener">Spotify</a><a class="pf pf-ghost" href="/podcast.html">所有單集</a></span></aside>
+    
+    <nav class="toc" aria-label="文章目錄"><div class="toc-h">📑 目錄</div><ul><li class="toc-l2"><a href="#sec-1">為什麼 AI 代理需要安全帶？</a></li><li class="toc-l2"><a href="#sec-2">AWS re:Invent 2026 為何把資安長推上主舞台？</a></li><li class="toc-l2"><a href="#sec-3">AI 代理有哪四層安全防護？</a></li><li class="toc-l2"><a href="#sec-4">真實事故如何說明這些防護的必要性？</a></li><li class="toc-l2"><a href="#sec-5">這四層防護如何覆蓋企業不同層級的需求？</a></li><li class="toc-l2"><a href="#sec-6">如何判斷 AI 工具是否足夠成熟？</a></li><li class="toc-l2"><a href="#sec-7">常見問題</a></li><li class="toc-l3"><a href="#sec-8">AI 代理自動執行工作時出錯要負什麼責任？</a></li><li class="toc-l3"><a href="#sec-9">Nitro 沙盒、Azure Gateway、Mistral 監控這些工具企業要全部買嗎？</a></li><li class="toc-l3"><a href="#sec-10">為什麼 AI 代理的安全與傳統軟體安全不同？</a></li></ul></nav>
+    <div class="post-body"><!--BODY:START--><p><strong>重點整理</strong></p><ul><li>AI 代理從「回答問題」進化到「自動執行」，風險性質改變，需要四層防護：隔離、權限、監控、稽核</li><li>AWS re:Invent 2026 與亞馬遜、微軟、Mistral 同時推出安全套件，象徵產業共識：安全是正式上線前的必備條件</li><li>沒有安全帶的 AI 代理跑再快也沒人敢用；判斷工具成不成熟的關鍵在「可控性」而非「功能強」</li></ul><h2 id="sec-1">為什麼 AI 代理需要安全帶？</h2><p>AI 代理的價值在於自動執行真實工作——下訂單、調整權限設定、轉帳、修改基礎設施——但自動執行意味著錯誤的代價從「回答錯誤資訊」變成「直接損失金錢、造成安全漏洞、破壞系統」。這集 Podcast 用汽車安全帶的歷史打開話題：1959 年富豪發明三點式安全帶前，汽車就存在，但直到速度變快、事故變多，整個產業才認識到安全帶不是奢侈品而是基礎設施——甚至富豪主動把專利免費開放給所有車廠。今天的 AI 代理站在同一個拐點。</p><h2 id="sec-2">AWS re:Invent 2026 為何把資安長推上主舞台？</h2><p>AWS re:Invent 2026 在拉斯維加斯開幕的官方主題就是讓 AI 代理從試驗走向正式上線，而資安與治理成了這場盛會的核心。根據媒體檢視，十五家參展廠商中十二家主打 AI 代理的資安與治理，AWS 甚至讓首席資安長（Chief Information Security Officer）站上主題演講的舞台——這在技術大會上罕見。背後邏輯很清楚：當 AI 開始自主執行命令時，企業管理層最關心的不再是「AI 能不能做」，而是「我敢不敢讓 AI 做」。</p><h2 id="sec-3">AI 代理有哪四層安全防護？</h2><p>這集整理出四條安全帶，分別對應隔離、權限、監控與稽核四個維度。</p><p><strong>安全帶一：Nitro 沙盒的隔離房間。</strong>亞馬遜的 Nitro 沙盒是一個硬體級別的隔離容器，確保每個 AI 代理在獨立的虛擬環境內執行，即使代理行為失控或被攻擊，也不會影響同一台機器上的其他代理或系統。</p><p><strong>安全帶二：最小權限憑證的門禁卡。</strong>主代理與子代理不共用同一張萬能存取卡，而是根據各自的真實需求分配權限。比如負責「查詢訂單」的子代理只拿到讀取訂單資料庫的憑證，不會同時擁有「刪除訂單」或「轉帳」的權限。這樣即使代理被竄改或注入惡意指令，損害範圍也被限縮。</p><p><strong>安全帶三：Azure AI Gateway 與 Agent 365 的統一管制。</strong>微軟針對企業級別的 AI 代理部署，推出了統一的身分、工具與花費管理平台。所有代理的呼叫都經過這個 Gateway，企業可以設定每個代理的日預算上限、能使用的工具清單、稽核日誌自動保存。</p><p><strong>安全帶四：Mistral Managed Agents 的行車記錄器。</strong>Mistral 強化了代理行為的可視化與失敗追蹤，特別是抓出「安靜失敗」的錯誤——代理不報錯，但暗地裡做了不該做的事。這集提到的例子包括代理默默改寫了資料、跳過了必要的驗證步驟卻沒有警告。</p><h2 id="sec-4">真實事故如何說明這些防護的必要性？</h2><p>這集舉了三個近期真實事件。澳洲政府對使用 AI 代理執行政務做過審查，發現代理可能在合規檢查中出現盲點。更直接的例子是 Railway（一個開發者平台）的 API 金鑰遭盜刷，代理在數小時內燒掉了七十四萬美元的雲端資源。還有安全公司 Dragos 的誘餌研究發現，攻擊者開始主動針對 AI 代理的輸入進行注入攻擊，試圖誘導代理執行特定操作。這些事故證明了一個事實：防護不是「以防萬一」，而是已經在發生。</p><h2 id="sec-5">這四層防護如何覆蓋企業不同層級的需求？</h2><p>三家廠商的做法各有強項。亞馬遜著重基礎設施層的隔離（Nitro 沙盒），這是底層的護城河。微軟著重企業管理層（Gateway 與預算限制），解決 CTO、CFO 最關心的「我能控制住它嗎？」。Mistral 著重監控與稽核層，讓公司能回答「它做了什麼？為什麼做？」。這三層堆疊起來，涵蓋了從硬體隔離、權限管理、到日常監督的全景防護。</p><h2 id="sec-6">如何判斷 AI 工具是否足夠成熟？</h2><p>很多人用「功能有多強」來評估 AI 工具，但一個更可靠的指標是「有多可控」。這集強調，AI 代理的導入本質上是一個管理專案，不是純技術專案。工具支援多細粒度的權限控制嗎？能提供多詳細的稽核日誌嗎？是否能設定操作預算上限？能否快速回滾代理的錯誤決策？這些才是判斷工具成熟度的指標。從 2022 年「AI 能不能做」到 2026 年「我敢不敢用」，整個產業走過了四年的信任建立過程。</p><h2 id="sec-7">常見問題</h2><h3 id="sec-8">AI 代理自動執行工作時出錯要負什麼責任？</h3><p>責任歸屬取決於你如何設定代理的權限與監控機制。如果企業配置了最小權限原則並定期稽核代理行為，出錯損失會被限制在預設的範圍內；如果沒有防護，代理可能造成遠超預期的損害，企業負完全責任。這就是為什麼資安治理成了 AI 代理上線前的必備條件。</p><h3 id="sec-9">Nitro 沙盒、Azure Gateway、Mistral 監控這些工具企業要全部買嗎？</h3><p>不一定。如果你只用亞馬遜 AWS 生態，Nitro 沙盒內建；如果主要在微軟 Azure，Gateway 是標準配置；如果選 Mistral 代理，監控與稽核已包含。企業應根據現有基礎設施與風險等級選擇，但「不能沒有防護」是底線。</p><h3 id="sec-10">為什麼 AI 代理的安全與傳統軟體安全不同？</h3><p>傳統軟體的行為是預先寫死的；AI 代理的行為是動態學習的，可能在你沒預料的情況下走偏。而且代理有自主執行能力——它不只是處理資料，還能發起真實世界的動作（轉帳、下訂單、改系統）。這導致出錯的速度與規模都遠超預期，所以需要隔離、權限、監控與稽核這四層實時防護。</p>
+<hr>
+<p>📚 <strong>同主題的其他單集 / 文章，延伸聽下去：</strong></p>
+<ul>
+<li><a href="/post/461/">加拿大政府AI網攻案警示：台灣關鍵基礎設施如何防守AI輔助駭客</a></li>
+<li><a href="/post/460/">AI代理攻擊首現歐洲：瑞士關鍵基礎設施遭入侵意味著什麼</a></li>
+<li><a href="/post/458/">量化模型崛起如何改寫AI資安防線？數值運算時代的新威脅</a></li>
+</ul>
+<p>🎙 <strong>這篇文章延伸自 Podcast《操作一下》。</strong>想用聽的，完整一集在這裡：</p>
+<ul>
+<li><a href="https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ac853b44-c7d9-421e-a9ec-bb5ca51f5352" target="_blank" rel="noopener">在 SoundOn 收聽這集</a></li>
+<li><a href="https://podcasts.apple.com/tw/podcast/id1620760720?i=1000805146496" target="_blank" rel="noopener">在 Apple Podcast 收聽</a></li>
+<li><a href="https://open.spotify.com/episode/1TUc0Gp0ckYVsjhDRd4QL2" target="_blank" rel="noopener">在 Spotify 收聽</a></li>
+<li><a href="/podcast.html">瀏覽所有單集 →</a></li>
+</ul><!--BODY:END--></div>
+    <nav class="post-nav">
+      <a class="pn" href="/post/461/"><span>← 上一篇</span><b>加拿大政府AI網攻案警示：台灣關鍵基礎設施如何防守AI輔助駭客</b></a>
+      <a class="pn pn-r" href="/post/460/"><span>下一篇 →</span><b>AI代理攻擊首現歐洲：瑞士關鍵基礎設施遭入侵意味著什麼</b></a>
+    </nav>
+    <section class="st-related" aria-labelledby="rel-t"><h2 id="rel-t">延伸閱讀</h2><ul><li><a href="/post/433/"><span class="h-meta"><span class="h-cat">資安</span></span><b>AI安全認證新時代：BSI方案如何重塑企業防禦體系？</b></a></li><li><a href="/post/416/"><span class="h-meta"><span class="h-cat">資安</span></span><b>Meta AI助理Muse爆發的資安隱憂：代理AI如何成為企業防線新破口</b></a></li><li><a href="/post/314/"><span class="h-meta"><span class="h-cat">雲端</span><span>🎙 Podcast</span></span><b>AI41｜Meta Compute 雲端算力服務上線：如何改變 AI 產業競局？</b></a></li></ul></section>
+    <section class="nl-box" id="newsletter" aria-labelledby="nl-newsletter-t">
+  <h2 class="nl-t" id="nl-newsletter-t">每集一封，把這週的重點寄給你</h2>
+  <p class="nl-d">新一集 Podcast 上線時寄出：本集重點整理與延伸閱讀，大約每週一封。不發廣告，信末一鍵退訂。</p>
+  <form class="nl-form" data-source="post" novalidate>
+    <label class="sr-only" for="nl-newsletter">Email</label>
+    <input id="nl-newsletter" type="email" name="email" required placeholder="your@email.com" autocomplete="email" inputmode="email" enterkeyhint="send" aria-describedby="nl-newsletter-msg">
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="nl-hp">
+    <button type="submit">訂閱</button>
+  </form>
+  <p class="nl-msg" id="nl-newsletter-msg" role="status" aria-live="polite"></p>
+</section>
+  </article>
+</main>
+<footer class="st-foot"><div class="st-shell">
+  <div class="st-foot-brand"><strong>操作一下</strong><p>Jin 的科技 Podcast 與部落格：把 AI、雲端與資安的變化，說得清楚也說得有用。</p></div>
+  <nav aria-label="主題"><h2>主題</h2><a href="/category/AI/">AI</a><a href="/category/%E9%9B%B2%E7%AB%AF/">Cloud</a><a href="/category/%E8%B3%87%E5%AE%89/">Cyber Security</a><a href="/category/%E9%96%B1%E8%AE%80/">閱讀</a><a href="/category/%E6%88%90%E9%95%B7/">成長</a></nav>
+  <nav aria-label="探索"><h2>探索</h2><a href="/podcast.html">Podcast</a><a href="/search/">搜尋</a><a href="/faq/">常見問題</a><a href="/glossary/">術語庫</a><a href="/about/">關於 Jin</a></nav>
+  <nav aria-label="收聽與追蹤"><h2>收聽與追蹤</h2><a href="https://podcasts.apple.com/tw/podcast/id1620760720" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://open.spotify.com/show/0PV8lmSxw1f7y0n6mZGSPl" target="_blank" rel="noopener">Spotify</a><a href="https://feeds.soundon.fm/podcasts/aa7727c5-7aa2-4403-8a87-b91a8d842f7b.xml" target="_blank" rel="noopener">RSS</a><a href="https://www.instagram.com/operation.tw/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.net/@operation.tw" target="_blank" rel="noopener">Threads</a><a href="https://www.youtube.com/@%E6%93%8D%E4%BD%9C%E4%B8%80%E4%B8%8B" target="_blank" rel="noopener">YouTube</a></nav>
+  <p class="st-foot-stats" aria-label="網站瀏覽統計">累積瀏覽 <strong data-stat="total">—</strong> 次 · 今日 <strong data-stat="visitors_today">—</strong> 位訪客、<strong data-stat="today">—</strong> 次瀏覽</p>
+  <p class="st-foot-bottom">© 2022–2026 操作一下 · operation.tw · <a href="/feed.xml">文章 RSS</a></p>
+</div></footer>
+<script src="/js/site.js?v=6e19850d" defer></script>
+</body>
+</html>
