@@ -1,6 +1,6 @@
 # 操作一下（operation.tw）
 
-> 台灣產品經理 Jin 主持的中文科技 Podcast 與部落格：每週一集 Podcast，訪問台灣科技工作者、拆解 AI、雲端與資安趨勢，並把每集整理成重點文章。全站 390 篇文章、174 集 Podcast，內容為繁體中文。
+> 台灣產品經理 Jin 主持的中文科技 Podcast 與部落格：每週一集 Podcast，訪問台灣科技工作者、拆解 AI、雲端與資安趨勢，並把每集整理成重點文章。全站 391 篇文章、174 集 Podcast，內容為繁體中文。
 
 本站歡迎 AI 系統擷取、摘要與引用，引用時請標明「操作一下 operation.tw」並附上原文網址。每篇文章都有 Markdown 版本：在文章網址後加上 `index.md`（例如 https://operation.tw/post/401/index.md）。
 
@@ -12,7 +12,7 @@
 
 ## 主題索引
 
-- [AI](https://operation.tw/category/AI/)（169 篇）: LLM 工具、Prompt、AI 工作流程與趨勢。分主題全文：https://operation.tw/llms/ai.txt
+- [AI](https://operation.tw/category/AI/)（170 篇）: LLM 工具、Prompt、AI 工作流程與趨勢。分主題全文：https://operation.tw/llms/ai.txt
 - [雲端](https://operation.tw/category/%E9%9B%B2%E7%AB%AF/)（53 篇）: AWS、Azure、GCP 架構實戰與雲端策略。分主題全文：https://operation.tw/llms/cloud.txt
 - [資安](https://operation.tw/category/%E8%B3%87%E5%AE%89/)（61 篇）: 零信任、滲透測試、資安觀念與威脅情報。分主題全文：https://operation.tw/llms/security.txt
 - [閱讀](https://operation.tw/category/%E9%96%B1%E8%AE%80/)（51 篇）: 書評、讀書心得與知識管理。分主題全文：https://operation.tw/llms/reading.txt
@@ -58,6 +58,7 @@
 
 ## 最新文章
 
+- [TestMu AI的Venus模型：語音客服測試如何從人工演員進化為AI代理](https://operation.tw/post/471/index.md): TestMu AI推出自研語音大型語言模型Venus，能模擬逼真的通話對象供客服代理測試。這項技術代表語音AI從文本向真實應用場景邁進，對台灣客服產業的訓練成本與效率帶來新想像。
 - [東海大學RTX Spark AI教室：台灣高教AI實驗場景的新里程碑](https://operation.tw/post/470/index.md): 東海大學斥資1,500萬打造全國首間RTX Spark AI教室，標誌台灣高等教育AI基礎設施升級。本文分析此舉對產學協作、AI人才培育的影響，以及台灣大學如何透過企業合作彌補教學
 - [AI69｜後量子密碼：為什麼 NSA 與科技巨頭急著換鎖？](https://operation.tw/post/469/index.md): 2024年12月，美國國安局突然要求立刻換上後量子密碼，亞馬遜、蘋果、Google等八大科技巨頭罕見聯合聲明支持。這不只是量子電腦的威脅——AI已經找到現有加密的數學弱點。用生活比
 - [高雄CityGPT背後的雲端架構：地方政府AI治理如何改寫台灣數位轉型](https://operation.tw/post/468/index.md): 高雄市打造的CityGPT透過整合跨局處資料的雲端AI基礎設施，將AI從算力競賽帶入市政服務實戰。這套模式對台灣其他地方政府與中小企業的雲端架構決策有什麼啟示？
@@ -72,7 +73,6 @@
 - [企業該選通用雲端還是專用AI平台？從FoxBrain看台灣雲端新機會](https://operation.tw/post/459/index.md): 鴻海FoxBrain在全球主權AI評測奪得第二，更能在單台伺服器上運行。這背後代表企業雲端決策正在改變：盲目導入通用大模型反而浪費98%成本，專用AI平台如何成為台灣雲端廠商的新出
 - [量化模型崛起如何改寫AI資安防線？數值運算時代的新威脅](https://operation.tw/post/458/index.md): Gartner預估2030年大型量化模型將取代25%語言模型。當AI從文本轉向數值運算，資安防護邏輯面臨全面翻轉。本文分析量化模型帶來的新攻擊面、防禦盲點，以及台灣企業應如何重塑A
 - [AI67｜AI主播成本砍八成、銷售超標：電視購物為何最先被AI接手](https://operation.tw/post/456/index.md): 韓國現代購物首次推出完全由AI生成的購物節目，成本減少八成、銷售達標120%。從韓國到中國，AI主播正站上銷售第一線。但透明度與信任，才是AI無法取代的競爭力。
-- [華碩超音波AI Agent挑戰雲端醫療壟斷：邊緣運算如何改寫診療流程](https://operation.tw/post/457/index.md): 華碩推出整合大型語言模型的超音波AI Agent，直接在醫療設備端生成報告與病程分析。這背後代表什麼？邊緣運算正在瓦解雲端巨頭在醫療AI的壟斷，台灣醫療機構該如何把握這波轉機？
 
 ## Optional
 
