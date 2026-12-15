@@ -6,7 +6,7 @@
 - 作者：Jin（https://operation.tw/about/）
 - 分類：AI
 - 發布：2026-12-15
-- Podcast 單集：AI70_趨勢操作｜聽得出嘆氣、看得懂動作，還能連續工作一整天：GPT-6.3 Astra 改變了什麼？（Apple Podcasts：https://podcasts.apple.com/tw/podcast/id1620760720）
+- Podcast 單集：AI70_趨勢操作｜聽得出嘆氣、看得懂動作，還能連續工作一整天：GPT-6.3 Astra 改變了什麼？（Apple Podcasts：https://podcasts.apple.com/tw/podcast/id1620760720?i=1000807554806）
 - 引用時請標明來源：操作一下 operation.tw
 
 ---
