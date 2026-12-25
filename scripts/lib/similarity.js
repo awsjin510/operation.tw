@@ -11,7 +11,7 @@ const DUP_TEXT = 0.15;
 const TITLE_STOP = new Set('台灣 灣企 企業 業如 如何 何應 時代 背後 為什 什麼 麼是 解析 啟示 新的 的新 灣科 科技 技企 業的 的合 你的 我們 全球 趨勢 關鍵 下一 一步 真正 重塑 影響 挑戰 機會 崛起'.split(' '));
 
 function tokens(t) {
-  t = String(t || '').toLowerCase().replace(/^[a-z]{1,6}\d{1,4}\s*[｜|_]/, '');
+  t = String(t || '').toLowerCase().replace(/^[a-z]{1,6}\d{1,4}[a-z]?\s*[｜|_]/, '');
   const words = (t.match(/[a-z0-9][a-z0-9.+-]*/g) || []).filter((w) => w.length > 1 && w !== 'ai');
   const bigrams = [];
   for (const seg of t.replace(/[^㐀-鿿]/g, ' ').split(/\s+/).filter(Boolean)) {

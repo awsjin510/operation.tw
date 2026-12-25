@@ -94,6 +94,7 @@ function llmsTxt({ posts, episodes, CAT_DESC, isPodcastPost }) {
 ## 關於作者與節目
 
 - [關於 Jin](${SITE}/about/): 作者介紹、經歷、聯絡方式與社群連結
+- [合作邀約](${SITE}/collab/): 上節目受訪、推薦來賓、演講邀約的合作方式與節目數據
 - [Podcast《操作一下》所有單集](${SITE}/podcast.html): ${episodes.length} 集，分為 AI 趨勢、來賓訪談、閱讀操作三個系列，每集附重點整理文章
 - [Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1620760720)、[Spotify](https://open.spotify.com/show/0PV8lmSxw1f7y0n6mZGSPl)、[RSS](https://feeds.soundon.fm/podcasts/aa7727c5-7aa2-4403-8a87-b91a8d842f7b.xml)
 

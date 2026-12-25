@@ -67,16 +67,20 @@
           if (j[el.dataset.stat] != null) el.textContent = fmt(j[el.dataset.stat]);
         });
       })
-      .catch(function () {});
+      .catch(function () {})
+      .finally(function () { // 沒拿到數字：骨架停止閃動並隱藏（保留空間，不位移）
+        Array.prototype.forEach.call(document.querySelectorAll('[data-stat]:empty'), function (el) { el.closest('[data-stat-wrap]').style.visibility = 'hidden'; });
+      });
   }
 
-  // ── 3. 文章瀏覽數 ──
+  // ── 3. 文章瀏覽數（未達門檻不顯示：低數字反而削弱信任）──
+  var MIN_VIEWS = 100;
   function trackPost(id) {
     post('/api/views/post', { id: id })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (j) {
         var el = document.getElementById('pv');
-        if (el && j && j.views != null) el.textContent = ' · ' + fmt(j.views) + ' 次瀏覽';
+        if (el && j && j.views >= MIN_VIEWS) el.textContent = ' · ' + fmt(j.views) + ' 次瀏覽';
       })
       .catch(function () {});
   }
@@ -87,7 +91,7 @@
       if (!map) return;
       Array.prototype.forEach.call(els, function (el) {
         var v = map[el.dataset.viewsId];
-        if (v != null) el.textContent = fmt(v) + ' 次瀏覽';
+        if (v >= MIN_VIEWS) el.textContent = fmt(v) + ' 次瀏覽';
       });
     }).catch(function () {});
   }
@@ -131,7 +135,23 @@
     if (target && box.contains(target)) { if (target.tagName === 'DETAILS') target.open = true; target.scrollIntoView(); }
   }
 
+  // ── 4. 複製文章連結 ──
+  function onCopy(e) {
+    var btn = e.currentTarget, msg = btn.parentNode.querySelector('.st-share-msg'), text = btn.dataset.copy;
+    var show = function (t) { msg.textContent = t; clearTimeout(btn._t); btn._t = setTimeout(function () { msg.textContent = ''; }, 3000); };
+    var p = navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject();
+    p.catch(function () { // 舊瀏覽器或權限被擋：退回 execCommand
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand('copy');
+      ta.remove(); btn.focus();
+      if (!ok) throw new Error('copy');
+    }).then(function () { show('已複製連結 ✓'); }, function () { show('複製失敗，請從網址列複製'); });
+  }
+
   function init() {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (b) { b.addEventListener('click', onCopy); });
     Array.prototype.forEach.call(document.querySelectorAll('[data-list]'), setupList);
     var forms = document.querySelectorAll('.nl-form');
     for (var i = 0; i < forms.length; i++) forms[i].addEventListener('submit', onSubmit);

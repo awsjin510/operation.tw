@@ -10,10 +10,12 @@
   var ICO_SPOT = '<svg class="pf-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.6 14.43a.62.62 0 0 1-.86.2c-2.35-1.43-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.22c3.81-.87 7.09-.5 9.72 1.12.3.18.39.57.2.86Zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.57 11.23 1.33.37.22.48.7.26 1.07Zm.1-2.83C14.7 8.97 9.37 8.8 6.29 9.73a.94.94 0 1 1-.54-1.8c3.53-1.07 9.42-.86 13.13 1.34a.94.94 0 0 1-.96 1.61Z"/></svg>';
 
   var EPS = [];
+  var postText = {}; // 文章網址 → 標題＋摘要（第一次搜尋時才從 search-index.json 載入）
   var state = { q: '', series: '', sort: 'new', shown: PAGE };
   var list = document.getElementById('p-list');
   var count = document.getElementById('p-count');
   var more = document.getElementById('p-more');
+  var end = document.getElementById('p-end');
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -23,7 +25,7 @@
   function card(e) {
     var t = esc(e.title), series = SERIES[e.series] || '';
     return '<li class="p-ep" data-series="' + e.series + '">' +
-      '<img class="p-ep-art" src="' + esc(e.art || '/logo.jpg') + '" alt="" width="96" height="96" loading="lazy" decoding="async">' +
+      '<span class="p-art" data-series="' + e.series + '"><img src="/logo-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><b aria-hidden="true">' + esc(e.code || series) + '</b></span>' +
       '<div class="p-ep-body"><p class="h-meta"><span class="h-cat">' + esc(e.code || series) + '</span><span>' + esc(series) + '</span><time datetime="' + esc(e.date) + '">' + esc(e.date) + '</time>' + (e.dur ? '<span>' + e.dur + ' 分鐘</span>' : '') + '</p>' +
       '<h3 class="p-ep-t">' + (e.post ? '<a href="' + esc(e.post) + '">' + t + '</a>' : t) + '</h3>' +
       '<p class="p-ep-d">' + esc(e.d) + '</p><div class="p-ep-actions">' +
@@ -35,13 +37,13 @@
   }
 
   function filtered() {
-    var q = state.q.toLowerCase();
-    var arr = EPS.slice(1).filter(function (e) {
+    // 比對規則與 /search/ 一致：每個關鍵字都要出現在標題、重點文章摘要或單集簡介
+    var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    var arr = EPS.filter(function (e) {
       if (state.series && e.series !== state.series) return false;
-      return !q || (e.title + ' ' + e.d).toLowerCase().indexOf(q) !== -1;
+      var text = (e.title + ' ' + e.d + ' ' + (postText[e.post] || '')).toLowerCase();
+      return terms.every(function (t) { return text.indexOf(t) !== -1; });
     });
-    // 搜尋時把最新一集也納入（上方大卡只在預設檢視時代表它）
-    if (q && (!state.series || EPS[0].series === state.series) && (EPS[0].title + ' ' + EPS[0].d).toLowerCase().indexOf(q) !== -1) arr.unshift(EPS[0]);
     var by = {
       old: function (a, b) { return a.date.localeCompare(b.date); },
       long: function (a, b) { return b.dur - a.dur; },
@@ -56,6 +58,7 @@
     list.innerHTML = arr.slice(0, state.shown).map(card).join('');
     count.textContent = arr.length ? '共 ' + arr.length + ' 集' + (state.q ? '符合「' + state.q + '」' : '') : '找不到符合的單集，換個關鍵字試試。';
     more.hidden = arr.length <= state.shown;
+    end.hidden = !arr.length || !more.hidden;
   }
 
   // ── 播放器 ──
@@ -90,7 +93,7 @@
   var timer;
   document.getElementById('p-q').addEventListener('input', function (ev) {
     clearTimeout(timer);
-    timer = setTimeout(function () { state.q = ev.target.value.trim(); state.shown = PAGE; ready.then(render); }, 150);
+    timer = setTimeout(function () { state.q = ev.target.value.trim(); state.shown = PAGE; ready.then(state.q ? loadPostText : null).then(render); }, 150);
   });
   document.getElementById('p-sort').addEventListener('change', function (ev) { state.sort = ev.target.value; state.shown = PAGE; ready.then(render); });
   var chips = document.querySelectorAll('.p-chips .chip');
@@ -103,6 +106,16 @@
     });
   });
   more.addEventListener('click', function () { state.shown += PAGE; ready.then(render); });
+
+  var postTextReady;
+  function loadPostText() {
+    if (!postTextReady) {
+      postTextReady = fetch('/search-index.json').then(function (r) { return r.json(); }).then(function (j) {
+        j.posts.forEach(function (p) { if (p.p) postText[p.u] = p.t + ' ' + p.e; });
+      }).catch(function () { postTextReady = null; }); // 載入失敗：先只比對標題與簡介，下次搜尋再試
+    }
+    return postTextReady;
+  }
 
   function load() {
     return fetch('/episodes-lite.json').then(function (r) { return r.json(); }).then(function (j) {

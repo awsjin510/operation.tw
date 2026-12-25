@@ -25,7 +25,7 @@ const esc = (s) => String(s == null ? '' : s).replace(/[<>&]/g, (c) => ({ '<': '
 const unsubToken = (email) => crypto.createHmac('sha256', SERVICE_TOKEN).update(email).digest('hex').slice(0, 32);
 const unsubUrl = (email) => `${CF_API_BASE}/api/unsubscribe?e=${encodeURIComponent(email)}&t=${unsubToken(email)}`;
 
-function buildHtml(posts, email) {
+function buildHtml(posts, unsub) {
   const cards = posts.map((p) => {
     const url = `${SITE}/post/${p.id}/`;
     const cover = p.image && p.image.startsWith('/') ? `${SITE}${p.image}` : '';
@@ -36,7 +36,6 @@ function buildHtml(posts, email) {
       <a href="${url}" style="display:inline-block;background:#0a84ff;color:#fff;text-decoration:none;padding:10px 20px;border-radius:8px;font-size:15px">閱讀全文 →</a>
     </td></tr>`;
   }).join('');
-  const unsub = unsubUrl(email);
   return `<div style="font-family:system-ui,-apple-system,sans-serif;max-width:600px;margin:0 auto;padding:24px">
     <div style="text-align:center;padding-bottom:16px;border-bottom:1px solid #eee;margin-bottom:24px">
       <a href="${SITE}" style="font-size:22px;font-weight:700;color:#0a84ff;text-decoration:none">🎙 操作一下</a>
@@ -76,7 +75,7 @@ async function sendForPosts(posts) {
     from: FROM,
     to: [email],
     subject,
-    html: buildHtml(posts, email),
+    html: buildHtml(posts, unsubUrl(email)),
     headers: { 'List-Unsubscribe': `<${unsubUrl(email)}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' },
   }));
 
@@ -88,7 +87,7 @@ async function sendForPosts(posts) {
   console.log(`  ✓ 電子報已寄給 ${sent}/${subscribers.length} 位訂閱者(${posts.length} 篇)`);
 }
 
-module.exports = { sendForPosts };
+module.exports = { sendForPosts, buildHtml };
 
 // CLI:node send-newsletter.js <id> [id...]
 if (require.main === module) {

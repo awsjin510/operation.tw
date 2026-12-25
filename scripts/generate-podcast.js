@@ -10,6 +10,8 @@
 const fs = require('fs');
 const path = require('path');
 const RSSParser = require('rss-parser');
+const { fixText } = require('./lib/zh');
+const { fixEpisodeTitle } = require('./lib/episode');
 
 const RSS_URL = 'https://feeds.soundon.fm/podcasts/aa7727c5-7aa2-4403-8a87-b91a8d842f7b.xml';
 const SPOTIFY_SHOW = 'https://open.spotify.com/show/0PV8lmSxw1f7y0n6mZGSPl';
@@ -174,10 +176,10 @@ async function main() {
     }
 
     return {
-      title: item.title || '',
+      title: fixText(fixEpisodeTitle(item.title || '', date)),
       date,
       dur,
-      desc: item.contentSnippet || item.content || '',
+      desc: fixText(item.contentSnippet || item.content || ''),
       url: (item.enclosure && item.enclosure.url) || '',
       art,
       soundon: item.link || '', // RSS 的 item.link 是 SoundOn 播放頁（非 Apple）

@@ -6,6 +6,8 @@
   var list = document.getElementById('s-list');
   var count = document.getElementById('s-count');
   var chips = document.querySelectorAll('.p-chips .chip');
+  var sort = document.getElementById('s-sort');
+  var MAX = 60;
   var idx = null, type = '';
 
   function esc(s) {
@@ -23,7 +25,7 @@
     return out;
   }
   function score(item, terms) {
-    var t = (item.t + ' ' + (item.k || '')).toLowerCase(), e = (item.e || '').toLowerCase(), s = 0;
+    var t = (item.t + ' ' + (item.k || '')).toLowerCase(), e = ((item.e || '') + ' ' + (item.s || '')).toLowerCase(), s = 0;
     for (var i = 0; i < terms.length; i++) {
       var w = terms[i];
       var inT = t.indexOf(w) !== -1, inE = e.indexOf(w) !== -1;
@@ -47,10 +49,9 @@
     if (type !== 'post') idx.eps.forEach(function (e) { items.push({ k: 'ep', it: e }); });
     var hits = items.map(function (x) { x.s = score(x.it, terms); return x; })
       .filter(function (x) { return x.s > 0; })
-      .sort(function (a, b) { return b.s - a.s || b.it.d.localeCompare(a.it.d); })
-      .slice(0, 60);
-    count.textContent = hits.length ? '找到 ' + hits.length + ' 筆「' + q + '」的結果' + (hits.length === 60 ? '（顯示前 60 筆）' : '') : '找不到「' + q + '」，換個關鍵字，或試試較短的詞。';
-    list.innerHTML = hits.map(function (x) {
+      .sort(function (a, b) { return (sort.value === 'new' ? 0 : b.s - a.s) || b.it.d.localeCompare(a.it.d); });
+    count.textContent = hits.length ? '找到 ' + hits.length + ' 筆「' + q + '」的結果' + (hits.length > MAX ? '（顯示前 ' + MAX + ' 筆）' : '') : '找不到「' + q + '」，換個關鍵字，或試試較短的詞。';
+    list.innerHTML = hits.slice(0, MAX).map(function (x) {
       var it = x.it, ext = x.k === 'ep' && it.x;
       return '<li><a href="' + esc(it.u) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + mark(it.t, terms) + '</a>' +
         '<span class="h-meta"><span class="h-cat">' + (x.k === 'ep' ? '🎙 ' : '') + esc(it.c) + '</span><time>' + esc(it.d) + '</time></span>' +
@@ -66,6 +67,7 @@
     });
   });
   document.querySelector('.s-form').addEventListener('submit', function (e) { e.preventDefault(); run(); });
+  sort.addEventListener('change', run);
   var timer;
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 200); });
 

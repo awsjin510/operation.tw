@@ -59,7 +59,7 @@ function spotifySearchUrl(title) {
   return title ? 'https://open.spotify.com/search/' + encodeURIComponent(title) : SPOTIFY_SHOW;
 }
 
-const { episodeCode } = require('./lib/episode');
+const { episodeCode, fixEpisodeTitle } = require('./lib/episode');
 
 // 在乾淨標題前補上 EP 集數碼（例：AI35｜…）。已有正確前綴則不重複加。
 function prefixEpisodeCode(cleanTitle, epTitle) {
@@ -111,7 +111,7 @@ async function fetchEpisodes() {
     if (item.pubDate || item.isoDate) {
       try { date = new Date(item.pubDate || item.isoDate).toISOString().split('T')[0]; } catch (_) {}
     }
-    return { guid, title: (item.title || '').trim(), desc, art, apple: item.link || '', date };
+    return { guid, title: fixEpisodeTitle((item.title || '').trim(), date), desc, art, apple: item.link || '', date };
   });
 }
 

@@ -1,0 +1,12 @@
+{
+  "_說明": "首頁與合作頁可人工維護的內容。改完跑 node scripts/build-static.js。startHere 的 posts 填文章 id；guests 填來賓單集的文章 id，留空就顯示最近 6 集訪談；timeline 每筆 {\"year\":\"2024\",\"text\":\"…\"}，留空就不顯示；newsletterSample 留空就用站內範例頁；subscriberNote 是可公開的訂閱人數文案，留空就不顯示。",
+  "startHere": [
+    { "title": "AI 入門", "for": "想用 AI 提升工作效率的上班族", "posts": [5, 38, 80] },
+    { "title": "企業 AI 導入", "for": "正在評估或推動 AI 專案的主管與 PM", "posts": [125, 99, 123] },
+    { "title": "來賓訪談精選", "for": "想轉職，或想聽科技人真實經驗的你", "posts": [217, 213, 282] }
+  ],
+  "guests": [],
+  "timeline": [],
+  "newsletterSample": "",
+  "subscriberNote": ""
+}
