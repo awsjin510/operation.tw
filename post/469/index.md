@@ -19,7 +19,7 @@
 
 ## 為什麼 NSA 會突然要求加速換上後量子密碼？
 
-美國國安局在12月初突然發聲明，要求國安系統立刻加速切換到後量子密碼，幾小時後亞馬遜、蘋果、Google、微soft、OpenAI、Anthropic、Cloudflare、甲骨文發出聯合聲明表態支持——這種規模的協調在科技業罕見，說明威脅的緊急性。這次催大家換鎖的，與其說是量子電腦（業界還在等多年），不如說是AI自己找到了現有加密方式底層數學的弱點。OpenAI與Anthropic在測試未公開模型時證實，研究人員發現了某些加密方式的漏洞，而且這些弱點一直都存在。Cloudflare執行長甚至說，後量子標準也許更適合叫「後AI標準」。
+美國國安局在12月初突然發聲明，要求國安系統立刻加速切換到後量子密碼，幾小時後亞馬遜、蘋果、Google、微軟、OpenAI、Anthropic、Cloudflare、甲骨文發出聯合聲明表態支持——這種規模的協調在科技業罕見，說明威脅的緊急性。這次催大家換鎖的，與其說是量子電腦（業界還在等多年），不如說是AI自己找到了現有加密方式底層數學的弱點。OpenAI與Anthropic在測試未公開模型時證實，研究人員發現了某些加密方式的漏洞，而且這些弱點一直都存在。Cloudflare執行長甚至說，後量子標準也許更適合叫「後AI標準」。
 
 ## 加密到底是什麼？為什麼要用鎖來比喻？
 
@@ -69,8 +69,8 @@
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c2214aaf-ae17-4411-8903-a91478aab215)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000806656192)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI69_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20%E9%8E%96%E5%8C%A0%E5%8D%8A%E5%A4%9C%E5%96%8A%E6%8F%9B%E9%8E%96%EF%BC%9ANSA%20%E8%88%87%E5%85%AB%E5%A4%A7%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E7%82%BA%E4%BB%80%E9%BA%BC%E6%80%A5%E8%91%97%E6%8F%9B%E4%B8%8A%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC%EF%BC%9F)
+- [在 Spotify 收聽](https://open.spotify.com/episode/4Nu2H36YKvs2lSrXivkJRU)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

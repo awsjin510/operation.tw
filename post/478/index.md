@@ -81,8 +81,8 @@ OpenAI 表示內容會被加密，但因為 Skydive 是持續監看螢幕的模�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/194a7997-b7ad-42f8-9dae-0b2e19a04158)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000808595079)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI71_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9CAI%20%E9%95%B7%E5%87%BA%E6%89%8B%E4%BA%86%EF%BC%9AOpenAI%20Skydive%20%E9%82%8A%E7%9C%8B%E8%9E%A2%E5%B9%95%E3%80%81%E9%82%8A%E8%81%BD%E4%BD%A0%E8%AA%AA%E3%80%81%E9%82%8A%E5%B9%AB%E4%BD%A0%E6%93%8D%E4%BD%9C%E9%9B%BB%E8%85%A6)
+- [在 Spotify 收聽](https://open.spotify.com/episode/406WWzJiPbaNTAiQPOOvCu)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

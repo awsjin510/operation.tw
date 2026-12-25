@@ -86,8 +86,8 @@ Cal Newport 提供五個今天下班就能試行的實戰細節。
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/1e55e81f-6ef2-4d8c-a70e-6bbdd910e971)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000796395822)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI60_%E9%96%B1%E8%AE%80%E6%93%8D%E4%BD%9C%EF%BD%9C%E4%BD%A0%E5%BE%88%E5%BF%99%EF%BC%8C%E4%BD%86%E7%9C%9F%E6%AD%A3%E7%94%A2%E5%87%BA%E4%BA%86%E4%BB%80%E9%BA%BC%EF%BC%9F%E3%80%8A%E6%B7%B1%E5%BA%A6%E5%B7%A5%E4%BD%9C%E5%8A%9B%E3%80%8B%E5%9C%A8%20AI%20%E6%99%82%E4%BB%A3%E6%9B%B4%E5%80%BC%E9%8C%A2)
+- [在 Spotify 收聽](https://open.spotify.com/episode/13o6DuXAmzZUCI7hqTjHEn)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

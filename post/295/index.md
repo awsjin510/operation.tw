@@ -1,4 +1,4 @@
-# AI36｜幸福不在更快更多，而在過得剛剛好——北歐時間管理的啟示
+# AI36B｜幸福不在更快更多，而在過得剛剛好——北歐時間管理的啟示
 
 > AI 工具普及後反而讓我們更忙？丹麥人每週只工作 37 小時卻蟬聯世界競爭力第一。透過《北歐時間》一書的「五種時間」練習，我們學會時間的真實價值不是效率，而是活得更像自己。
 
@@ -6,7 +6,7 @@
 - 作者：Jin（https://operation.tw/about/）
 - 分類：閱讀
 - 發布：2026-06-29
-- Podcast 單集：AI36_閱讀操作 | 《北歐時間》：幸福不在更快更多，而在過得剛剛好（Apple Podcasts：https://podcasts.apple.com/tw/podcast/id1620760720?i=1000774769405）
+- Podcast 單集：AI36B_閱讀操作 | 《北歐時間》：幸福不在更快更多，而在過得剛剛好（Apple Podcasts：https://podcasts.apple.com/tw/podcast/id1620760720?i=1000774769405）
 - 引用時請標明來源：操作一下 operation.tw
 
 ---
@@ -85,7 +85,7 @@
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000774769405)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/01883d58-97fd-4a0f-bc59-240efb7c362b)
 

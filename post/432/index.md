@@ -71,8 +71,8 @@
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/2cddbb01-c35a-41dc-b097-40f357fdeff8)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000796998197)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI61_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E6%95%88%E7%8E%87%E8%AE%8A%E9%AB%98%E3%80%81%E5%B7%A5%E4%BD%9C%E8%AE%8A%E5%A4%9A%EF%BC%9AAI%20%E8%AE%93%E8%81%B7%E5%A0%B4%E8%B6%8A%E4%BE%86%E8%B6%8A%E7%B4%AF%E7%9A%84%E4%B8%89%E5%80%8B%E5%8E%9F%E5%9B%A0)
+- [在 Spotify 收聽](https://open.spotify.com/episode/13s8kIBPuXTLxTz5dpzFCV)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

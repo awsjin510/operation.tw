@@ -253,7 +253,7 @@ AI網攻能自動化傳統需要人力的偵測與適應過程，將攻擊速度
 
 # AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護
 
-> AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。
+> AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微軟 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。
 
 - 網址：https://operation.tw/post/462/
 - 作者：Jin（https://operation.tw/about/）
@@ -329,9 +329,9 @@ AWS re:Invent 2026 在拉斯維加斯開幕的官方主題就是讓 AI 代理從
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ac853b44-c7d9-421e-a9ec-bb5ca51f5352)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000805146496)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI68_%E9%9B%B2%E7%AB%AF%E6%93%8D%E4%BD%9C%EF%BD%9C%E6%9B%BF%20AI%20%E4%BB%A3%E7%90%86%E7%B9%AB%E4%B8%8A%E5%AE%89%E5%85%A8%E5%B8%B6%EF%BC%9AAWS%20re%3AInvent%202026%20%E7%9A%84%E4%BF%A1%E4%BB%BB%E5%A4%A7%E7%A7%80)
+- [在 Spotify 收聽](https://open.spotify.com/episode/1TUc0Gp0ckYVsjhDRd4QL2)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -719,9 +719,9 @@ PHP2Shell 事件證明，AI 能將原本需要數月才能完成的漏洞分析�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/a890209b-8898-485a-b7e8-7ff40a77b2a6)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000797692965)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI63_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E8%A4%87%E9%9B%9C%EF%BC%8C%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%98%AF%E5%AE%89%E5%85%A8%E7%9A%84%E7%90%86%E7%94%B1%EF%BC%9APHP2Shell%20%E8%88%87%20AI%20%E8%B3%87%E5%AE%89%E6%94%BB%E9%98%B2%E8%BD%89%E6%8A%98%E9%BB%9E)
+- [在 Spotify 收聽](https://open.spotify.com/episode/4Ea0DNJjohWCrQgE3apSQY)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -845,7 +845,7 @@ BSI方案驗證生物辨識系統的準確性與無偏見性、大型語言模�
 
 - 大型 AI 企業可能為高質量內容支付授權費，形成新的成本競爭壁壘
 - 中小型 AI 新創將難以獲得優質訓練數據，創新門檻提高
-- 企業級 AI 應用將倾向於使用「授權合規」的專有模型或數據集，推動企業級 AI 訓練市場的商業化
+- 企業級 AI 應用將傾向於使用「授權合規」的專有模型或數據集，推動企業級 AI 訓練市場的商業化
 
 這實際上是一場資源重新分配：過去 AI 企業免費使用內容創作者的勞動成果，未來必須轉移部分價值回到內容方手中。
 
@@ -1004,7 +1004,7 @@ AI交易分析工具的快速普及，背後反映的是新興市場金融民主
 
 ## 企業現有資安監控為何失效？
 
-傳統企業資安架構假設威脅來自外部或已識別的内部用戶，但代理AI的決策過程往往是黑盒的——即使安全團隊監控到異常操作，也難以判斷是正常AI推理還是被惡意指令控制。相比之下，2026年AI攻擊全面化的趨勢已經显示，企業防禦速度跟不上攻擊演進。當一個被植入後門的代理AI在後台自動執行數百筆跨部門資料轉移、權限提升或外洩指令時，基於規則的偵測系統將瞬間過載，而日誌分析的延遲性更會讓溯源變成事後諸葛。
+傳統企業資安架構假設威脅來自外部或已識別的內部用戶，但代理AI的決策過程往往是黑盒的——即使安全團隊監控到異常操作，也難以判斷是正常AI推理還是被惡意指令控制。相比之下，2026年AI攻擊全面化的趨勢已經顯示，企業防禦速度跟不上攻擊演進。當一個被植入後門的代理AI在後台自動執行數百筆跨部門資料轉移、權限提升或外洩指令時，基於規則的偵測系統將瞬間過載，而日誌分析的延遲性更會讓溯源變成事後諸葛。
 
 ## 台灣企業應從哪三個層次重新設防？
 
@@ -1012,7 +1012,7 @@ AI交易分析工具的快速普及，背後反映的是新興市場金融民主
 
 ## 美國將AI資安升格國安議題代表什麼？
 
-美國總統令將AI Cybersecurity提升為國家安全議題，反映出代理AI的風險已經超越單一企業層次，成為涉及國家關鍵基礎設施的戰略威脅。這意味著台灣企業若使用Meta Muse或類似服務，未來可能面臨來自主管機關、供應鏈客户的合規審查——要求提交代理AI的安全認證、風險評估與事件應變計畫。同時，隨著主權AI議題升溫，台灣政府與企業正在評估自主開發代理AI的必要性，以降低對美國科技廠商的資安依賴。
+美國總統令將AI Cybersecurity提升為國家安全議題，反映出代理AI的風險已經超越單一企業層次，成為涉及國家關鍵基礎設施的戰略威脅。這意味著台灣企業若使用Meta Muse或類似服務，未來可能面臨來自主管機關、供應鏈客戶的合規審查——要求提交代理AI的安全認證、風險評估與事件應變計畫。同時，隨著主權AI議題升溫，台灣政府與企業正在評估自主開發代理AI的必要性，以降低對美國科技廠商的資安依賴。
 
 ## 對台灣金融、製造業的實際威脅是什麼？
 
@@ -1338,7 +1338,7 @@ AI 之所以能加速攻擊，根本原因不是算法有多聰明，而是它�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/dfd95007-3049-437e-b251-42f96f7f98a1)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000788763001)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI55%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C_%E5%BE%9E2%E6%98%9F%E6%9C%9F%E5%A3%93%E5%88%B0%2010%20%E5%B0%8F%E6%99%82%EF%BC%9AAI%20%E6%8A%8A%E6%94%BB%E6%93%8A%E6%94%B9%E6%88%90%E6%A9%9F%E5%99%A8%E9%80%9F%E5%BA%A6)
 
@@ -2417,7 +2417,7 @@ Anthropic 這一週做的事，不只是發模型，而是在展示一種新的�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000772283662)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/0dd1615e-dbd6-4a7a-86bc-528065821dca)
 
@@ -2606,7 +2606,7 @@ Anthropic 這一週做的事，不只是發模型，而是在展示一種新的�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000771233588)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/b7ff6b59-40e1-440f-912a-37dee6a15c83)
 
@@ -2685,7 +2685,7 @@ Google 整合了四個核心元件，這集 Podcast 逐一拆解它們的角色�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000770851573)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/53af0c52-6862-4f66-969c-d5eaaad4790e)
 
@@ -2986,7 +2986,7 @@ Edward 的職涯路徑——從資安工程師轉型為產品經理——本身�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000762484871)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/96edd610-5545-4039-bc26-6c7a45ffe356)
 
@@ -3066,7 +3066,7 @@ AI 代理的概念聽起來很遠，但它帶來的影響其實已經在發生�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000761676857)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/7f002158-f1e7-4542-b1a8-acfd8a1433ef)
 
@@ -3138,7 +3138,7 @@ Cursor 正式啟動多代理人平行工作流，意思是你不再只有一個 
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000760999315)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/0f087d0e-af78-4809-b954-84053603ed9b)
 
@@ -3551,7 +3551,7 @@ Glen 在整集節目中反覆強調一件事：職涯發展最大的敵人，是
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000747258624)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/e05270cf-e3ec-40ce-8664-dd4733d532aa)
 
@@ -3623,7 +3623,7 @@ MIS 的工作其實涵蓋範圍很廣，從硬體設備維護、系統建置、�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000743115967)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c3a2704b-0485-4233-a85e-61a3db5d205f)
 
@@ -3697,7 +3697,7 @@ Powter 的故事讓我印象最深的一句話是：「隨心所欲，活在當�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000738929690)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ae862d89-06e2-41e2-a008-f36aa8887afa)
 
@@ -3773,7 +3773,7 @@ AI 的出現，讓「努力的方向」變得更關鍵——你可以很努力�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000729187330)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/158db3fd-6f12-49d5-9674-7ebda350f885)
 
@@ -3841,7 +3841,7 @@ AI 的出現，讓「努力的方向」變得更關鍵——你可以很努力�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000727577065)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/30ffebbd-d107-4c76-a36e-9e2d5bade294)
 
@@ -3911,7 +3911,7 @@ AI 的出現，讓「努力的方向」變得更關鍵——你可以很努力�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000725789891)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/53c939af-91c4-418d-b8bb-8d96a0925b1e)
 
@@ -3991,10 +3991,10 @@ Kuro 經營「Kuro的資安學習手記」的初心，其實很單純——就�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000710489420)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/d7099965-ed35-4252-bceb-ac7eb1b6c8a2)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/EP71_%E9%81%94%E4%BA%BA%E6%93%8D%E4%BD%9C%20%7C%20%E8%B3%87%E6%B7%B1%E8%B3%87%E5%AE%89%E6%9E%B6%E6%A7%8B%E5%B8%ABKuro%20%7C%20%E5%AD%B8%E7%BF%92%E7%9A%84%E9%81%8E%E7%A8%8B%EF%BC%8C%E6%AF%94%E8%80%83%E5%88%B0%E8%AD%89%E7%85%A7%E6%9B%B4%E9%87%8D%E8%A6%81)
+- [在 Spotify 收聽](https://open.spotify.com/search/EP71_%E9%81%94%E4%BA%BA%E6%93%8D%E4%BD%9C%20%7C%20%E8%B3%87%E6%B7%B1%E8%B3%87%E5%AE%89%E6%9E%B6%E6%A7%8B%E5%B8%ABKuro%20%7C%20%E5%AD%B8%E7%BF%92%E7%9A%84%E9%81%8E%E7%A8%8B%EF%BC%8C%E6%AF%94%E8%80%83%E5%88%B0%E8%AD%89%E7%85%A7%E6%9B%B4%E9%87%8D%E8%A6%81%20)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

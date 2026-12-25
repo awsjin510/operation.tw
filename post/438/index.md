@@ -31,7 +31,7 @@
 
 ## 為什麼三十歲後履歷還畫不出一條線，是警訊？
 
-職涯發展應該是先挖深再拓寬：先在一個領域達到足夠深度，建立明確的專業識別，之後才能横向延伸到其他領域。但很多人的做法相反——每換一個工作都追求新技能、新經驗，結果履歷變得零碎，看不出一個清晰的主線。到了三十歲還是這樣，代表你的「籌碼」還在積累初級經驗，而非深化專業優勢。
+職涯發展應該是先挖深再拓寬：先在一個領域達到足夠深度，建立明確的專業識別，之後才能橫向延伸到其他領域。但很多人的做法相反——每換一個工作都追求新技能、新經驗，結果履歷變得零碎，看不出一個清晰的主線。到了三十歲還是這樣，代表你的「籌碼」還在積累初級經驗，而非深化專業優勢。
 
 AI正在讓「挖深的路變窄」，因為基礎工作被逐漸自動化，你需要更快速地達到真正有價值的深度層級。這也是為什麼現在職場對「有一件事做得特別好」的人需求更高。
 
@@ -81,8 +81,8 @@ AI正在讓「挖深的路變窄」，因為基礎工作被逐漸自動化，你
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/629dc75e-65e0-4af0-8722-c7e2ea68fb62)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000797979948)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI64_%E9%96%B1%E8%AE%80%E6%93%8D%E4%BD%9C%EF%BD%9C%E5%90%8D%E7%89%87%E6%98%AF%E5%85%AC%E5%8F%B8%E7%9A%84%EF%BC%8C%E7%B1%8C%E7%A2%BC%E6%89%8D%E6%98%AF%E4%BD%A0%E7%9A%84%EF%BC%9A%E5%A4%A7%E4%BA%BA%E5%AD%B8%E3%80%8A%E6%B2%92%E4%BA%86%E5%90%8D%E7%89%87%EF%BC%8C%E4%BD%A0%E9%82%84%E5%89%A9%E4%B8%8B%E4%BB%80%E9%BA%BC%EF%BC%9F%E3%80%8B)
+- [在 Spotify 收聽](https://open.spotify.com/episode/0H5qcUPHyjcDsNZM4QrBWG)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

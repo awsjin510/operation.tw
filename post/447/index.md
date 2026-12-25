@@ -83,8 +83,8 @@ AI 已經從單純的「工具」進化到「會自己把事情做完的獨立�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ac05b2f1-9087-4d1e-8652-61f7fa131c5a)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000801613143)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI66_%E9%96%B1%E8%AE%80%E6%93%8D%E4%BD%9C%EF%BD%9C%E7%95%B6%E6%99%BA%E6%85%A7%E5%83%8F%E6%B0%B4%E9%9B%BB%E4%B8%80%E6%A8%A3%E4%BE%BF%E5%AE%9C%EF%BC%8C%E4%BD%A0%E9%82%84%E5%89%A9%E4%B8%8B%E4%BB%80%E9%BA%BC%EF%BC%9F%E3%80%8A%E6%99%BA%E6%85%A7%E9%80%9A%E8%86%A8%E4%B8%8B%E7%9A%84%E6%96%B0%E5%95%86%E6%A9%9F%E3%80%8B)
+- [在 Spotify 收聽](https://open.spotify.com/episode/6zaMPrkTRsiZsct1jRZ1NK)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
