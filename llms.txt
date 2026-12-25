@@ -7,6 +7,7 @@
 ## 關於作者與節目
 
 - [關於 Jin](https://operation.tw/about/): 作者介紹、經歷、聯絡方式與社群連結
+- [合作邀約](https://operation.tw/collab/): 上節目受訪、推薦來賓、演講邀約的合作方式與節目數據
 - [Podcast《操作一下》所有單集](https://operation.tw/podcast.html): 176 集，分為 AI 趨勢、來賓訪談、閱讀操作三個系列，每集附重點整理文章
 - [Apple Podcasts](https://podcasts.apple.com/tw/podcast/id1620760720)、[Spotify](https://open.spotify.com/show/0PV8lmSxw1f7y0n6mZGSPl)、[RSS](https://feeds.soundon.fm/podcasts/aa7727c5-7aa2-4403-8a87-b91a8d842f7b.xml)
 
@@ -43,7 +44,7 @@
 - [AI71｜AI 長出手了：OpenAI Skydive 如何讓 ChatGPT 即時操作你的電腦](https://operation.tw/post/478/index.md): OpenAI 推出的 Skydive 功能讓 ChatGPT 看得到螢幕、聽得到聲音，能即時幫你操作電腦。反應速度比過去快 17 倍，但隨之而來的隱私風險、成本消耗與誤操作風險也更
 - [AI70｜GPT-6.3 Astra：AI 終於能聽語氣、看動作，這改變了什麼](https://operation.tw/post/473/index.md): OpenAI 推出的 GPT-6.3 Astra 首次原生理解聲音與影片，能聽出語氣、看懂連續動作，處理成本降到原本的二十分之一。新的「持續模式」讓 AI 自動工作數小時，但幻覺率
 - [AI69｜後量子密碼：為什麼 NSA 與科技巨頭急著換鎖？](https://operation.tw/post/469/index.md): 2024年12月，美國國安局突然要求立刻換上後量子密碼，亞馬遜、蘋果、Google等八大科技巨頭罕見聯合聲明支持。這不只是量子電腦的威脅——AI已經找到現有加密的數學弱點。用生活比
-- [AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護](https://operation.tw/post/462/index.md): AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Ni
+- [AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護](https://operation.tw/post/462/index.md): AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微軟 與 Mistral 推出 Nitro
 - [AI67｜AI主播成本砍八成、銷售超標：電視購物為何最先被AI接手](https://operation.tw/post/456/index.md): 韓國現代購物首次推出完全由AI生成的購物節目，成本減少八成、銷售達標120%。從韓國到中國，AI主播正站上銷售第一線。但透明度與信任，才是AI無法取代的競爭力。
 - [Qwen4-Max成本狂降62%：阿里如何重塑LLM商業競爭格局](https://operation.tw/post/451/index.md): 阿里巴巴推出Qwen4-Max，AI任務成本驟降62%，同時強化專業應用能力。在DeepSeek爆發算力危機的對比下，這場降價風暴將如何重新洗牌大模型市場？台灣企業又該如何應對？
 - [AI66｜智慧通膨時代：當 AI 比律師便宜，你的職場價值還剩什麼？](https://operation.tw/post/447/index.md): 當專業知識像水電一樣廉價普及，稀缺性消失了。本文拆解《智慧通膨下的新商機》核心觀點：AI 正從工具進化為獨立行動者，職場走向 K 型分化，而人味、信任與體驗成為新稀缺資源。找出你在

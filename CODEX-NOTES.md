@@ -34,7 +34,11 @@
 7. **SEO / GEO 埋點不可破壞**：`index.html` 開頭的 JSON-LD（Organization/Person/WebSite）、文章頁的 Article/FAQPage、`/glossary/` 的 DefinedTermSet、`llms.txt`、canonical。
    文章內文固定格式 `<h2>常見問題</h2>` + `<h3>問句</h3><p>答案</p>`（×3）是給結構化資料解析器用的，別改格式。
 
-8. **瀏覽數有兩層**：`posts.json` 的 `views` 是排程快照；即時值打 `GET /api/views/posts`（id→views 對照表）。卡片上的「N 次瀏覽」是使用者指定要顯示的，別移除。
+8. **瀏覽數有兩層**：`posts.json` 的 `views` 是排程快照；即時值打 `GET /api/views/posts`（id→views 對照表）。卡片與文章頁的「N 次瀏覽」滿 100 次才顯示（2026-12-25 使用者指定，門檻是 `js/site.js` 的 `MIN_VIEWS`）。
+
+   **簡體字、錯譯與單集編號**：`scripts/lib/cf-db.js` 讀寫內容時會自動修正，建置時再檢查一次。要補詞或更正編號請改 `scripts/content-fixes.json`，不要改產物；手動檢查跑 `node scripts/check-content.js`。
+   **人工維護的內容**：首頁精選路線、合作頁來賓、About 經歷時間軸、範例信網址、訂閱人數文案都在 `scripts/site-content.json`。
+   **新增公開目錄**（如 `collab/`）要同時加進 `scripts/git-add-site.sh` 與 `deploy-pages.yml` 的 `DIRS`，漏了就不會上線。
 
 9. **電子報**：表單按鈕呼叫 `nlSubmit()`，必須保留 `#nl-email` + `#nl-hp`（隱藏 honeypot）。寄送邏輯在 Worker + `scripts/send-newsletter.js`，前端別自己實作。
 

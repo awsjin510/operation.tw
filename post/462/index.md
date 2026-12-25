@@ -1,6 +1,6 @@
 # AI68｜AI 代理的安全帶：從試驗到正式上線的四層防護
 
-> AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微soft 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。
+> AI 代理即將進入生產環境，但自動執行指令、操作系統、花錢時一旦出錯誰來接住？AWS re:Invent 2026 聚焦資安治理，亞馬遜、微軟 與 Mistral 推出 Nitro 沙盒、最小權限憑證、Gateway 管制與行車記錄等四層安全措施，讓企業敢把關鍵工作交給 AI。
 
 - 網址：https://operation.tw/post/462/
 - 作者：Jin（https://operation.tw/about/）
@@ -77,8 +77,8 @@ AWS re:Invent 2026 在拉斯維加斯開幕的官方主題就是讓 AI 代理從
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ac853b44-c7d9-421e-a9ec-bb5ca51f5352)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000805146496)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI68_%E9%9B%B2%E7%AB%AF%E6%93%8D%E4%BD%9C%EF%BD%9C%E6%9B%BF%20AI%20%E4%BB%A3%E7%90%86%E7%B9%AB%E4%B8%8A%E5%AE%89%E5%85%A8%E5%B8%B6%EF%BC%9AAWS%20re%3AInvent%202026%20%E7%9A%84%E4%BF%A1%E4%BB%BB%E5%A4%A7%E7%A7%80)
+- [在 Spotify 收聽](https://open.spotify.com/episode/1TUc0Gp0ckYVsjhDRd4QL2)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

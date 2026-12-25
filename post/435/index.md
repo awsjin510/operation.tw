@@ -85,8 +85,8 @@ GROW 是四個問題：先問目標（Goal）是什麼，再了解現實（Reali
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/065e7476-fffa-4b6c-9c48-fea0ea485bf6)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000797519815)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI62_%E9%96%B1%E8%AE%80%E6%93%8D%E4%BD%9C%EF%BD%9C%E5%BE%9E%E3%80%8C%E6%88%91%E5%BE%97%E9%80%99%E6%A8%A3%E3%80%8D%E5%88%B0%E3%80%8C%E6%88%91%E5%8F%AF%E4%BB%A5%E9%81%B8%E6%93%87%E3%80%8D%EF%BC%9A%E6%A8%8A%E7%99%BB%E3%80%8A%E4%B8%BB%E8%A7%92%E6%A8%A1%E5%BC%8F%E3%80%8B)
+- [在 Spotify 收聽](https://open.spotify.com/episode/3iR4nfGMipyEEXB2cEURys)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

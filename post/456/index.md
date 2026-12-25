@@ -71,8 +71,8 @@ AI主播可以取代製作流程與重複性勞動，但無法憑空創造影響
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/0bf07bf5-4dba-4c0f-82f7-a60681ebaf23)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000803693486)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI67_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20%E6%88%90%E6%9C%AC%E7%A0%8D%E5%85%AB%E6%88%90%E3%80%81%E6%A5%AD%E7%B8%BE%E8%B6%85%E6%A8%99%E5%85%A9%E6%88%90%EF%BC%9AAI%20%E4%B8%BB%E6%92%AD%E7%AB%99%E4%B8%8A%E9%8A%B7%E5%94%AE%E7%AC%AC%E4%B8%80%E7%B7%9A)
+- [在 Spotify 收聽](https://open.spotify.com/episode/52is7DIHTmpXqL8IdnMfHE)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

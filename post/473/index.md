@@ -79,8 +79,8 @@ OpenAI 在不調整價格的情況下，直接將付費方案的額度增加到�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c5934ad5-66f0-4132-a2a6-af982dd9e46b)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000807554806)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI70_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E8%81%BD%E5%BE%97%E5%87%BA%E5%98%86%E6%B0%A3%E3%80%81%E7%9C%8B%E5%BE%97%E6%87%82%E5%8B%95%E4%BD%9C%EF%BC%8C%E9%82%84%E8%83%BD%E9%80%A3%E7%BA%8C%E5%B7%A5%E4%BD%9C%E4%B8%80%E6%95%B4%E5%A4%A9%EF%BC%9AGPT-6.3%20Astra%20%E6%94%B9%E8%AE%8A%E4%BA%86%E4%BB%80%E9%BA%BC%EF%BC%9F)
+- [在 Spotify 收聽](https://open.spotify.com/episode/4fG8b0LwPhFiztbAUh40En)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

@@ -1,4 +1,4 @@
-# P80｜從口吃工程師到王牌講師：哲維的高能量溝通之路
+# EP80｜從口吃工程師到王牌講師：哲維的高能量溝通之路
 
 > 你是否因為內向害羞，而一再錯失表達自己的機會？這集《操作一下》邀請到《哲維說書》頻道主理人、《高能量溝通》作者哲維老師，分享他如何從深受表達障礙所苦的工程師，蛻變為能溫暖啟發他人的溝通專家。文章整理本集精華，帶你掌握「聽得懂、想得通、說得好」三大黃金法則，以及內向者在溝通上的隱藏優勢。
 
@@ -6,7 +6,7 @@
 - 作者：Jin（https://operation.tw/about/）
 - 分類：成長
 - 發布：2025-08-29
-- Podcast 單集：P80_達人操作 | 高能量演說家_哲維 | 從不善表達到王牌講師，「願世界，因我們變得更好」— 讓你影響力翻倍的高能量溝通（Apple Podcasts：https://podcasts.apple.com/tw/podcast/id1620760720?i=1000724101691）
+- Podcast 單集：EP80_達人操作 | 高能量演說家_哲維 | 從不善表達到王牌講師，「願世界，因我們變得更好」— 讓你影響力翻倍的高能量溝通（Apple Podcasts：https://podcasts.apple.com/tw/podcast/id1620760720?i=1000724101691）
 - 引用時請標明來源：操作一下 operation.tw
 
 ---
@@ -63,7 +63,7 @@
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000724101691)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/843ee9d8-f0ef-46a9-bc9e-d7de52d095f8)
 

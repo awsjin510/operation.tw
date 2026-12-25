@@ -8,6 +8,15 @@
  */
 'use strict';
 
+// 所有內容讀寫都經過這裡：讀出時修正簡體字與單集編號（D1 舊資料不必逐篇改），寫入前也先修正
+const { fixFields } = require('./zh');
+const { fixPostTitle } = require('./episode');
+const clean = (p) => {
+  const out = fixFields(p);
+  if (out.title && out.id) out.title = fixPostTitle(out.title, out.id);
+  return out;
+};
+
 const BASE = (process.env.CF_API_BASE || '').replace(/\/+$/, '');
 const SERVICE_TOKEN = process.env.CF_SERVICE_TOKEN || '';
 
@@ -52,13 +61,13 @@ async function req(method, pathname, { body, admin = false, retries = 3 } = {}) 
 
 module.exports = {
   // 公開：已發布清單（不含 body）
-  getPublishedPosts: () => req('GET', '/api/posts').then((r) => r.posts || []),
+  getPublishedPosts: () => req('GET', '/api/posts').then((r) => (r.posts || []).map(clean)),
   // 後台：含 body 的全部文章（build-static 取內文用）
-  getAllPostsWithBody: () => req('GET', '/api/admin/posts?include=body', { admin: true }).then((r) => r.posts || []),
+  getAllPostsWithBody: () => req('GET', '/api/admin/posts?include=body', { admin: true }).then((r) => (r.posts || []).map(clean)),
   // 後台：新增單篇，回傳含 id 的列
-  createPost: (obj) => req('POST', '/api/admin/posts', { admin: true, body: obj }).then((r) => (r.posts || [])[0]),
+  createPost: (obj) => req('POST', '/api/admin/posts', { admin: true, body: clean(obj) }).then((r) => (r.posts || [])[0]),
   // 後台：更新
-  updatePost: (id, patch) => req('PATCH', `/api/admin/posts/${id}`, { admin: true, body: patch }).then((r) => r.post),
+  updatePost: (id, patch) => req('PATCH', `/api/admin/posts/${id}`, { admin: true, body: clean({ ...patch }) }).then((r) => r.post),
   // 後台:刪除
   deletePost: (id) => req('DELETE', `/api/admin/posts/${id}`, { admin: true }),
   // 後台:數據分析（每日瀏覽/訂閱時序）

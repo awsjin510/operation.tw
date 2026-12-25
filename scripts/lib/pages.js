@@ -8,6 +8,8 @@ const chrome = require('./chrome');
 const { esc, CATS, catHref, topicArt, FAVICON_TAGS, siteHeader, SITE_FOOTER, newsletterBox, asset } = chrome;
 const { episodeCode } = require('./episode');
 const geo = require('./geo');
+const site = require('../site-content.json');
+const { buildHtml } = require('../send-newsletter');
 
 const SITE = 'https://operation.tw';
 const APPLE_SHOW = 'https://podcasts.apple.com/tw/podcast/id1620760720';
@@ -39,7 +41,8 @@ function episodesLite(episodes) {
     title: e.title, code: episodeCode(e.title), series: seriesOf(e.title), date: e.date, dur: e.dur || 0,
     art: e.art || '', url: e.url || '', apple: e.apple || APPLE_SHOW,
     // Spotify 目前只有「用標題搜尋」的網址，很長又可由標題推回 → 不存，用 spotHref() 現算
-    spot: e.spot && !/\/search\//.test(e.spot) ? e.spot : '', post: e.post || '', d: clip(e.desc, 110),
+    // 例外：編號更正過的單集（AI36B、EP80），平台上仍是原標題，要保留原本的搜尋網址
+    spot: e.spot && e.spot !== spotHref({ title: e.title }) ? e.spot : '', post: e.post || '', d: clip(e.desc, 110),
   }));
 }
 
@@ -71,6 +74,9 @@ ${chrome.THEME_CSS}
 ${extra}`;
 }
 
+// 單集縮圖：節目主封面＋編號徽章＋系列色（原縮圖的標題字縮小後讀不到）。js/podcast.js 的 art() 版型要一致
+const epArt = (e) => `<span class="p-art" data-series="${e.series}"><img src="/logo-192.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><b aria-hidden="true">${esc(e.code || SERIES[e.series])}</b></span>`;
+
 // 平台按鈕（Apple 單集頁／Spotify／SoundOn）
 function platformLinks(ep, { compact = false } = {}) {
   const t = esc(ep.title);
@@ -93,7 +99,7 @@ function episodeRow(e) {
   const href = e.post || e.apple || APPLE_SHOW;
   const ext = !e.post;
   return `<li class="h-ep-row">
-  <img src="${esc(e.art || '/logo.jpg')}" alt="" width="72" height="72" loading="lazy" decoding="async">
+  ${epArt(e)}
   <div><span class="h-meta"><span class="h-cat">${esc(e.code || SERIES[e.series])}</span><time datetime="${esc(e.date)}">${esc(e.date)}</time>${e.dur ? `<span>${e.dur} 分鐘</span>` : ''}</span>
   <a class="h-ep-t" href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(e.title)}</a></div>
 </li>`;
@@ -132,7 +138,7 @@ function generateHomePage({ posts, episodes, thumbWebp, CAT_ICON, CAT_DESC, CF_B
     </div>
     <div class="h-actions">
       <a class="btn btn-primary" href="${esc(heroCta)}">▶ 收聽最新一集</a>
-      <a class="btn btn-ghost" href="#newsletter">訂閱電子報</a>
+      <a class="btn btn-ghost" href="#start">看精選單集</a>
     </div>
   </div>
   ${ep ? `<article class="h-ep" aria-labelledby="h-ep-t">
@@ -149,13 +155,23 @@ function generateHomePage({ posts, episodes, thumbWebp, CAT_ICON, CAT_DESC, CF_B
   const stats = `<section class="h-stats" aria-label="網站概況"><div class="st-shell h-stats-grid">
   <div><strong>${eps.length} 集</strong><span>Podcast，約 ${hours} 小時</span></div>
   <div><strong>${posts.length} 篇</strong><span>文章與單集重點</span></div>
-  <div><strong data-stat="total">—</strong><span>累積瀏覽</span></div>
-  <div><strong data-stat="visitors_today">—</strong><span>今日訪客（<span data-stat="today">—</span> 次瀏覽）</span></div>
+  <div data-stat-wrap><strong data-stat="total"></strong><span>累積瀏覽</span></div>
+  <div data-stat-wrap><strong data-stat="visitors_today"></strong><span>今日訪客（<span data-stat="today"></span> 次瀏覽）</span></div>
 </div></section>`;
 
   const podcast = `<section class="h-sec h-sec-band" id="podcast" aria-labelledby="h-pod-t"><div class="st-shell">
   <div class="h-head"><div><p class="h-eyebrow">Listen</p><h2 id="h-pod-t">最近幾集 Podcast</h2><p>通勤、運動時聽；想複習就讀每集的重點整理。</p></div><a class="h-more" href="/podcast.html">所有單集 →</a></div>
   <ul class="h-ep-list">${eps.slice(1, 5).map(episodeRow).join('')}</ul>
+</div></section>`;
+
+  const byId = new Map(posts.map((p) => [Number(p.id), p]));
+  const start = `<section class="h-sec" id="start" aria-labelledby="h-start-t"><div class="st-shell">
+  <div class="h-head"><div><p class="h-eyebrow">Start here</p><h2 id="h-start-t">第一次來？從這裡開始</h2><p>三條路線，挑一條最接近你的。</p></div></div>
+  <div class="h-routes">${site.startHere.map((r) => `<div class="h-route"><h3>${esc(r.title)}</h3><p>適合${esc(r.for)}</p><ol>${r.posts.map((id) => {
+    const p = byId.get(Number(id));
+    if (!p) throw new Error(`site-content.json 的 startHere 找不到文章 ${id}（不存在，或是被併入主文的重複文）`);
+    return `<li><a href="${postUrl(p)}">${esc(p.title)}</a></li>`;
+  }).join('')}</ol></div>`).join('')}</div>
 </div></section>`;
 
   const articles = `<section class="h-sec" id="posts" aria-labelledby="h-posts-t"><div class="st-shell">
@@ -178,7 +194,7 @@ function generateHomePage({ posts, episodes, thumbWebp, CAT_ICON, CAT_DESC, CF_B
     <h2 id="h-about-t">我是 Jin，操作一下</h2>
     <p>一位喜歡探索新趨勢、學習新事物的 PM。常有朋友問我：「這要怎麼操作？怎麼開始？」網路上的資訊總是碎片化，於是我把它們整理成自己的版本，加入實際操作的經驗與觀點——這就是「操作一下」的起點。</p>
     <p>在這裡，我分享雲端、資安、AI、閱讀與成長的操作，也邀請各產業的朋友，聊他們領域的學習歷程。</p>
-    <div class="h-actions"><a class="btn btn-ghost" href="/podcast.html">收聽 Podcast</a><a class="btn btn-ghost" href="/about/">更多關於 Jin</a><a class="btn btn-ghost" href="mailto:keepfighting510@gmail.com">合作邀約</a></div>
+    <div class="h-actions"><a class="btn btn-ghost" href="/podcast.html">收聽 Podcast</a><a class="btn btn-ghost" href="/about/">更多關於 Jin</a><a class="btn btn-ghost" href="/collab/">合作邀約</a></div>
   </div>
 </div></section>`;
 
@@ -200,6 +216,7 @@ ${siteHeader('home')}
 ${hero}
 ${stats}
 ${podcast}
+${start}
 ${articles}
 ${topics}
 ${about}
@@ -216,7 +233,7 @@ ${chrome.SITE_JS}
 function epCard(e, i) {
   const series = SERIES[e.series];
   return `<li class="p-ep" data-series="${e.series}">
-  <img class="p-ep-art" src="${esc(e.art || '/logo.jpg')}" alt="" width="96" height="96" loading="lazy" decoding="async">
+  ${epArt(e)}
   <div class="p-ep-body">
     <p class="h-meta"><span class="h-cat">${esc(e.code || series)}</span><span>${esc(series)}</span><time datetime="${esc(e.date)}">${esc(e.date)}</time>${e.dur ? `<span>${e.dur} 分鐘</span>` : ''}</p>
     <h3 class="p-ep-t">${e.post ? `<a href="${esc(e.post)}">${esc(e.title)}</a>` : esc(e.title)}</h3>
@@ -233,10 +250,9 @@ function epCard(e, i) {
 function generatePodcastPage({ episodes, CF_BEACON }) {
   const eps = episodesLite(episodes);
   const ep = eps[0];
-  const rest = eps.slice(1);
   const hours = Math.round(eps.reduce((s, e) => s + (e.dur || 0), 0) / 60);
   const counts = { trend: 0, guest: 0, read: 0, other: 0 };
-  rest.forEach((e) => { counts[e.series]++; });
+  eps.forEach((e) => { counts[e.series]++; });
   const schema = {
     '@context': 'https://schema.org', '@type': 'PodcastSeries', '@id': `${SITE}/podcast.html#series`,
     name: '操作一下', url: `${SITE}/podcast.html`, webFeed: RSS, image: `${SITE}/logo.jpg`, inLanguage: 'zh-TW',
@@ -294,7 +310,7 @@ ${ep ? `<section class="st-shell p-latest" aria-labelledby="p-latest-t">
     <label class="sr-only" for="p-q">搜尋單集</label>
     <input id="p-q" type="search" placeholder="搜尋單集標題或內容…" autocomplete="off" enterkeyhint="search">
     <div class="p-chips" role="group" aria-label="依系列篩選">
-      <button type="button" class="chip" data-series="" aria-pressed="true">全部 <small>${rest.length}</small></button>
+      <button type="button" class="chip" data-series="" aria-pressed="true">全部 <small>${eps.length}</small></button>
       <button type="button" class="chip" data-series="trend" aria-pressed="false">AI 趨勢 <small>${counts.trend}</small></button>
       <button type="button" class="chip" data-series="guest" aria-pressed="false">來賓訪談 <small>${counts.guest}</small></button>
       <button type="button" class="chip" data-series="read" aria-pressed="false">閱讀操作 <small>${counts.read}</small></button>
@@ -302,9 +318,9 @@ ${ep ? `<section class="st-shell p-latest" aria-labelledby="p-latest-t">
     <label class="sr-only" for="p-sort">排序</label>
     <select id="p-sort"><option value="new">最新優先</option><option value="old">最舊優先</option><option value="long">最長優先</option><option value="short">最短優先</option></select>
   </div>
-  <p class="p-count" id="p-count" role="status" aria-live="polite">共 ${rest.length} 集</p>
-  <ul class="p-list" id="p-list">${rest.slice(0, STATIC_N).map((e, i) => epCard(e, i + 1)).join('')}</ul>
-  <div class="p-more-wrap"><button type="button" class="btn btn-ghost" id="p-more"${rest.length <= STATIC_N ? ' hidden' : ''}>顯示更多單集</button></div>
+  <p class="p-count" id="p-count" role="status" aria-live="polite">共 ${eps.length} 集</p>
+  <ul class="p-list" id="p-list">${eps.slice(0, STATIC_N).map(epCard).join('')}</ul>
+  <div class="p-more-wrap"><button type="button" class="btn btn-ghost" id="p-more"${eps.length <= STATIC_N ? ' hidden' : ''}>顯示更多單集</button><p class="p-count" id="p-end" hidden>已顯示全部</p></div>
   <noscript><p class="p-count">完整 ${eps.length} 集也可以在 <a href="${APPLE_SHOW}">Apple Podcasts</a> 收聽。</p></noscript>
 </section>
 </main>
@@ -367,6 +383,8 @@ ${siteHeader('about')}
   <h2>我在做什麼</h2>
   <p>我是一位喜歡探索新趨勢、學習新事物的 PM。實踐的過程中，常有朋友問我：「這要怎麼操作？怎麼開始？」網路上的資訊總是碎片化、少了整合性，於是我把它們整理成自己的版本，加入實際操作的經驗與觀點——這就是「操作一下」的起點。</p>
   <p>2022 年開始，我每週製作一集 Podcast，到現在已經有 <strong>${eps.length} 集</strong>、約 <strong>${hours} 小時</strong>的內容，網站上有 <strong>${posts.length} 篇</strong>文章。</p>
+  ${site.timeline.length ? `<h2>經歷與證照</h2>
+  <ol class="about-tl">${site.timeline.map((t) => `<li><b>${esc(t.year)}</b><span>${esc(t.text)}</span></li>`).join('')}</ol>` : '<!-- TODO 經歷與證照：待 Jin 提供內容，填入 scripts/site-content.json 的 timeline 後會自動顯示 -->'}
   <h2>節目與內容</h2>
   <ul>
     <li><strong>AI 趨勢</strong>：拆解 AI 模型、雲端與資安的新變化，以及對台灣企業和上班族的實際影響。</li>
@@ -386,7 +404,7 @@ ${siteHeader('about')}
     <a class="pf pf-ghost" href="https://www.youtube.com/@%E6%93%8D%E4%BD%9C%E4%B8%80%E4%B8%8B" target="_blank" rel="noopener me"><span>YouTube</span></a>
   </p>
   <h2>合作與聯絡</h2>
-  <p>邀請上節目、合作或想推薦來賓，歡迎來信：<a href="mailto:keepfighting510@gmail.com">keepfighting510@gmail.com</a>。</p>
+  <p>想上節目、推薦來賓或邀請演講，請看<a href="/collab/">合作邀約</a>；也歡迎直接來信：<a href="mailto:keepfighting510@gmail.com">keepfighting510@gmail.com</a>。</p>
   <h2>引用本站內容</h2>
   <p>歡迎引用與分享，請標明「操作一下 operation.tw」並附上原文連結。每篇文章都有 Markdown 版本（文章網址加上 <code>index.md</code>），站台導覽見 <a href="/llms.txt">llms.txt</a>。</p>
   ${newsletterBox({ id: 'newsletter', compact: true, source: 'about' })}
@@ -398,7 +416,100 @@ ${chrome.SITE_JS}
 `;
 }
 
-// ── 搜尋頁 ───────────────────────────────────────────────────────
+// ── 合作邀約、隱私政策、電子報範例 ───────────────────────────────
+function simplePage({ title, h1, desc, path, nav = '', robots = '', CF_BEACON, body, cls = '' }) {
+  let h = head({ title, desc, url: `${SITE}${path}`, image: `${SITE}/logo.jpg`, extra: CF_BEACON,
+    schema: { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首頁', item: `${SITE}/` },
+      { '@type': 'ListItem', position: 2, name: h1, item: `${SITE}${path}` },
+    ] } });
+  if (robots) h = h.replace('content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"', `content="${robots}"`);
+  return `${h}</head>
+<body class="st">
+${siteHeader(nav)}
+<main id="main" class="st-narrow s-page about-page${cls}">
+  <nav class="st-crumb" aria-label="麵包屑"><a href="/">操作一下</a> › ${esc(h1)}</nav>
+  <h1>${esc(h1)}</h1>
+${body}
+</main>
+${SITE_FOOTER}
+${chrome.SITE_JS}
+</body>
+</html>
+`;
+}
+
+const MAIL = 'keepfighting510@gmail.com';
+function generateCollabPage({ posts, episodes, CF_BEACON }) {
+  const eps = episodesLite(episodes);
+  const hours = Math.round(eps.reduce((s, e) => s + (e.dur || 0), 0) / 60);
+  const guests = eps.filter((e) => e.series === 'guest' && e.post);
+  const picked = site.guests.length ? site.guests.map((id) => guests.find((e) => e.post === `/post/${id}/`)).filter(Boolean) : guests.slice(0, 6);
+  const mail = (subject) => `mailto:${MAIL}?subject=${encodeURIComponent(subject)}`;
+  return simplePage({
+    title: '合作邀約｜操作一下 Podcast', h1: '合作邀約', path: '/collab/', nav: 'collab', CF_BEACON,
+    desc: '想上《操作一下》受訪、推薦來賓，或邀請 Jin 演講？這裡有合作形式、可談主題、節目數據與聯絡方式。',
+    body: `  <p class="pg-lead">《操作一下》由產品經理 Jin 主持，聊 AI、雲端、資安，也訪問各領域的工作者。歡迎來信談合作。</p>
+  <div class="h-stats-grid collab-stats">
+    <div><strong>${eps.length} 集</strong><span>Podcast</span></div>
+    <div><strong>約 ${hours} 小時</strong><span>節目總長</span></div>
+    <div><strong>${posts.length} 篇</strong><span>文章與單集重點</span></div>
+  </div>
+  <h2>可以怎麼合作</h2>
+  <ul>
+    <li><strong>上節目受訪</strong>：分享你的專業、轉職或學習歷程。</li>
+    <li><strong>推薦來賓</strong>：介紹你覺得值得一聊的人。</li>
+    <li><strong>演講邀約</strong>：邀請 Jin 到你的活動、社群或公司分享。</li>
+  </ul>
+  <h2>可以談的主題</h2>
+  <p>AI 導入、雲端、資安、Podcast 經營、閱讀與職涯。</p>
+  <h2>${site.guests.length ? '來賓訪談精選' : '最近的來賓訪談'}</h2>
+  <ul>${picked.map((e) => `<li><a href="${esc(e.post)}">${esc(e.title)}</a>（${esc(e.date)}）</li>`).join('')}</ul>
+  <h2>聯絡方式</h2>
+  <p>請來信 <a href="${mail('[合作邀約] ')}">${MAIL}</a>，附上姓名、單位、合作形式，以及想聊的主題或活動時間。</p>
+  <p class="h-actions"><a class="btn btn-primary" href="${mail('[合作邀約] ')}">寫信給 Jin</a><a class="btn btn-ghost" href="/about/">認識 Jin</a></p>`,
+  });
+}
+
+function generatePrivacyPage({ CF_BEACON }) {
+  return simplePage({
+    title: '隱私政策｜操作一下', h1: '隱私政策', path: '/privacy/', CF_BEACON,
+    desc: '操作一下 operation.tw 如何處理電子報 Email 與網站瀏覽統計。',
+    body: `  <p class="pg-lead">這裡說明 operation.tw 會留下哪些資料、用在哪裡。</p>
+  <h2>電子報</h2>
+  <ul>
+    <li>訂閱時記錄你的 Email、訂閱時間，以及從哪個頁面訂閱。</li>
+    <li>Email 只用於寄送本電子報，不會出售或提供給第三方作其他用途。資料存放在 Cloudflare，信件透過寄信服務 Resend 寄出。</li>
+    <li>每封信底部都有退訂連結，確認退訂後 Email 會從訂閱名單刪除。</li>
+    <li>為了防止濫用，送出訂閱時會以 IP 位址計算次數，這份紀錄會定期清除。</li>
+  </ul>
+  <h2>網站瀏覽統計</h2>
+  <ul>
+    <li>網站會統計總瀏覽數、每日訪客數與文章瀏覽數，只累計數字，不記錄是誰看的。</li>
+    <li>為了不重複計算訪客，你的瀏覽器會存一個「今天來過」的日期（localStorage），可以隨時清除。</li>
+    <li>另外使用 Cloudflare Web Analytics 了解整體流量與載入速度。</li>
+  </ul>
+  <h2>外部服務</h2>
+  <p>單集音檔與部分封面圖來自 SoundOn；點選 Apple Podcasts、Spotify 或社群連結後，適用各平台自己的隱私政策。</p>
+  <h2>聯絡</h2>
+  <p>想查詢或刪除你的資料，請來信 <a href="mailto:${MAIL}">${MAIL}</a>。</p>`,
+  });
+}
+
+// 範例信用 send-newsletter.js 的同一個版型，內容是最新一集，實際收到的信就長這樣
+function generateNewsletterSamplePage({ posts, episodes, CF_BEACON }) {
+  const ep = episodesLite(episodes).find((e) => e.post);
+  const p = posts.find((x) => postUrl(x) === ep.post);
+  return simplePage({
+    title: '電子報範例｜操作一下', h1: '電子報範例', path: '/newsletter-sample/', robots: 'noindex, follow', CF_BEACON,
+    desc: '訂閱操作一下電子報後，每集會收到的信件範例。',
+    body: `  <p class="pg-lead">新一集上線時，你會收到像這樣的信。這封用的是最新一集：</p>
+  <div class="nl-sample">${buildHtml([p], '/privacy/')}</div>
+  ${newsletterBox({ id: 'newsletter', source: 'newsletter-sample' })}`,
+  });
+}
+
+// ── 搜尋頁（比對規則與 js/podcast.js 的單集搜尋一致：標題＋文章摘要＋單集簡介）───────────────────────────────────────────────────────
 function generateSearchPage({ CF_BEACON }) {
   return head({
     title: '搜尋文章與 Podcast｜操作一下',
@@ -420,7 +531,9 @@ ${siteHeader('search')}
     <button type="button" class="chip" data-type="post" aria-pressed="false">文章</button>
     <button type="button" class="chip" data-type="ep" aria-pressed="false">Podcast 單集</button>
   </div>
-  <p class="p-count" id="s-count" role="status" aria-live="polite">輸入關鍵字開始搜尋。</p>
+  <div class="s-bar"><p class="p-count" id="s-count" role="status" aria-live="polite">輸入關鍵字開始搜尋。</p>
+  <label class="sr-only" for="s-sort">排序</label><select id="s-sort"><option value="rel">依相關性排序</option><option value="new">最新優先</option></select></div>
+  <p class="s-note">搜尋範圍：標題、摘要與單集簡介。相關性以標題符合優先，同分時新的在前。</p>
   <ol class="s-list" id="s-list"></ol>
   <noscript><p>搜尋需要 JavaScript。也可以從 <a href="/category/AI/">主題頁</a> 或 <a href="/podcast.html">Podcast</a> 瀏覽。</p></noscript>
 </main>
@@ -441,7 +554,7 @@ function searchIndex(posts, episodes) {
   return {
     posts: posts.map((p) => {
       const e = epByPost[postUrl(p)];
-      return { t: p.title, u: postUrl(p), c: e ? `Podcast · ${SERIES[e.series]}` : p.category, d: date(p.date), e: clip(p.excerpt, 120), ...(e ? { p: 1, k: e.title } : {}) };
+      return { t: p.title, u: postUrl(p), c: e ? `Podcast · ${SERIES[e.series]}` : p.category, d: date(p.date), e: clip(p.excerpt, 120), ...(e ? { p: 1, k: e.title, s: e.d } : {}) };
     }),
     eps: lite.filter((e) => !e.post).map((e) => ({ t: e.title, u: e.apple, c: SERIES[e.series], d: e.date, e: e.d, x: 1 })),
   };
@@ -474,4 +587,5 @@ ${chrome.SITE_JS}
 `;
 }
 
-module.exports = { generateAboutPage, generateHomePage, generatePodcastPage, generateSearchPage, generate404, searchIndex, episodesLite, SERIES, postUrl };
+module.exports = {
+  generateCollabPage, generatePrivacyPage, generateNewsletterSamplePage, generateAboutPage, generateHomePage, generatePodcastPage, generateSearchPage, generate404, searchIndex, episodesLite, SERIES, postUrl };

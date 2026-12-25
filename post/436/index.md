@@ -73,8 +73,8 @@ PHP2Shell 事件證明，AI 能將原本需要數月才能完成的漏洞分析�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/a890209b-8898-485a-b7e8-7ff40a77b2a6)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000797692965)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI63_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E8%A4%87%E9%9B%9C%EF%BC%8C%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%98%AF%E5%AE%89%E5%85%A8%E7%9A%84%E7%90%86%E7%94%B1%EF%BC%9APHP2Shell%20%E8%88%87%20AI%20%E8%B3%87%E5%AE%89%E6%94%BB%E9%98%B2%E8%BD%89%E6%8A%98%E9%BB%9E)
+- [在 Spotify 收聽](https://open.spotify.com/episode/4Ea0DNJjohWCrQgE3apSQY)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)

@@ -29,10 +29,15 @@ const CAT_DESC = {
   成長: '個人成長、習慣養成與自媒體經營'
 };
 
-const { episodeCode } = require('./lib/episode');
+const { episodeCode, fixEpisodeTitle, fixPostTitle } = require('./lib/episode');
+const { fixFields, fixText } = require('./lib/zh');
+const { reportContent } = require('./lib/content-check');
 // 讀 episodes.json，建「集數碼 → 單集」對照（供文章頁加 PodcastEpisode 結構化資料）
 function loadEpisodes() {
-  try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'episodes.json'), 'utf8')); } catch (e) { return { episodes: [] }; }
+  let data;
+  try { data = JSON.parse(fs.readFileSync(path.join(ROOT, 'episodes.json'), 'utf8')); } catch (e) { return { episodes: [] }; }
+  data.episodes = (data.episodes || []).map((e) => fixFields({ ...e, title: fixEpisodeTitle(e.title, e.date) }));
+  return data;
 }
 function buildEpisodeMap(eps) {
   const map = {};
@@ -180,7 +185,10 @@ function extractFaq(body) {
 function loadPosts() {
   const raw = fs.readFileSync(path.join(ROOT, 'posts.json'), 'utf8');
   const data = JSON.parse(raw);
-  return (data.posts || [])
+  data.posts = (data.posts || []).map((p) => fixFields({ ...p, title: fixPostTitle(p.title, p.id) }));
+  const fixed = JSON.stringify(data);
+  if (fixed !== raw) fs.writeFileSync(path.join(ROOT, 'posts.json'), fixed);
+  return data.posts
     .filter(p => p.status === 'published')
     .sort((a, b) => new Date(b.date) - new Date(a.date));
 }
@@ -205,6 +213,19 @@ function buildToc(body) {
   return { body: withIds, toc };
 }
 
+// 閱讀時間：中文每分鐘約 400 字，英文單字算一個字
+function readingMinutes(body) {
+  const text = stripTags(body);
+  const n = (text.match(/[\u3400-\u9fff]/g) || []).length + (text.match(/[A-Za-z0-9]+/g) || []).length;
+  return Math.max(1, Math.round(n / 400));
+}
+
+function shareBar(title, url) {
+  const t = encodeURIComponent(`${title}｜操作一下`), u = encodeURIComponent(url);
+  const a = (href, label) => `<a class="btn btn-small btn-ghost" href="${esc(href)}" target="_blank" rel="noopener" aria-label="分享到 ${label}">${label}</a>`;
+  return `<div class="st-share" role="group" aria-label="分享這篇文章"><span>分享</span>${a(`https://social-plugins.line.me/lineit/share?url=${u}&text=${t}`, 'LINE')}${a(`https://www.facebook.com/sharer/sharer.php?u=${u}`, 'Facebook')}${a(`https://x.com/intent/post?text=${t}&url=${u}`, 'X')}<button type="button" class="btn btn-small btn-ghost" data-copy="${esc(`${title}｜操作一下 ${url}`)}">複製連結</button><span class="st-share-msg" role="status" aria-live="polite"></span></div>`;
+}
+
 // ── 產生個別文章 stub 頁 ────────────────────────────────────────────
 function generatePostPage(post, body, episode, neighbors, mainPost, related = []) {
   body = body || '';
@@ -219,8 +240,8 @@ function generatePostPage(post, body, episode, neighbors, mainPost, related = []
   body = bodyWithToc;
   const L = neighbors && neighbors.newer, R = neighbors && neighbors.older;
   const postNav = (L || R) ? `<nav class="post-nav">
-      ${L ? `<a class="pn" href="/post/${encodeURIComponent(L.slug || L.id)}/"><span>← 上一篇</span><b>${esc(L.title)}</b></a>` : '<span></span>'}
-      ${R ? `<a class="pn pn-r" href="/post/${encodeURIComponent(R.slug || R.id)}/"><span>下一篇 →</span><b>${esc(R.title)}</b></a>` : '<span></span>'}
+      ${L ? `<a class="pn" href="/post/${encodeURIComponent(L.slug || L.id)}/"><span>← 較新一篇 · ${esc(L.date)}</span><b>${esc(L.title)}</b></a>` : '<span></span>'}
+      ${R ? `<a class="pn pn-r" href="/post/${encodeURIComponent(R.slug || R.id)}/"><span>較舊一篇 · ${esc(R.date)} →</span><b>${esc(R.title)}</b></a>` : '<span></span>'}
     </nav>` : '';
   const slug  = post.slug || post.id;
   const url   = `${SITE_URL}/post/${encodeURIComponent(slug)}/`;
@@ -325,13 +346,14 @@ ${siteHeader(post.category)}
   <article>
     <div class="badge" style="color:${catColor};background:${catColor}1a"><img src="${topicArt(post.category)}" alt="" width="20" height="20">${esc(post.category)}</div>
     <h1>${esc(post.title)}</h1>
-    <div class="byline">作者 <a href="/about/" rel="author">Jin</a> · <time datetime="${esc(post.date)}">${esc(post.date)}</time>${(post.updated_at || '').slice(0, 10) > post.date ? ` · 最後更新 ${esc(post.updated_at.slice(0, 10))}` : ''}<span id="pv"></span></div>
+    <div class="byline">作者 <a href="/about/" rel="author">Jin</a> · <time datetime="${esc(post.date)}">${esc(post.date)}</time>${(post.updated_at || '').slice(0, 10) > post.date ? ` · 最後更新 ${esc(post.updated_at.slice(0, 10))}` : ''} · 閱讀約 ${readingMinutes(body)} 分鐘 · 分類 <a href="/category/${encodeURIComponent(post.category)}/" rel="tag">${esc(post.category)}</a><span id="pv"></span></div>
     ${post.image ? `<picture><source type="image/webp" srcset="${esc(imgWebp)}"><img class="cover" src="${esc(img)}" alt="${esc(post.title)}" width="1200" height="630"></picture>` : ''}
     <div class="excerpt"><p>${esc(post.excerpt || '')}</p></div>
     ${episode ? `<aside class="st-listen" aria-label="收聽這一集"><span>🎧 這篇整理自 Podcast<strong>${esc(episode.title)}</strong></span><span class="st-listen-btns">${episode.apple ? `<a class="pf pf-apple" href="${esc(episode.apple)}" target="_blank" rel="noopener">Apple Podcasts</a>` : ''}${episode.spot ? `<a class="pf pf-spotify" href="${esc(episode.spot)}" target="_blank" rel="noopener">Spotify</a>` : ''}<a class="pf pf-ghost" href="/podcast.html">所有單集</a></span></aside>` : ''}
     ${mainPost ? `<p class="st-main-note">這個主題有更完整的整理：<a href="/post/${encodeURIComponent(mainPost.slug || mainPost.id)}/">${esc(mainPost.title)} →</a></p>` : ''}
     ${toc}
     <div class="post-body"><!--BODY:START-->${body}<!--BODY:END--></div>
+    ${shareBar(post.title, url)}
     ${postNav}
     ${related.length ? `<section class="st-related" aria-labelledby="rel-t"><h2 id="rel-t">延伸閱讀</h2><ul>${related.map((r) => `<li><a href="/post/${encodeURIComponent(r.slug || r.id)}/"><span class="h-meta"><span class="h-cat">${esc(r.category)}</span>${episodeCode(r.title) ? '<span>🎙 Podcast</span>' : ''}</span><b>${esc(r.title)}</b></a></li>`).join('')}</ul></section>` : ''}
     ${newsletterBox({ id: 'newsletter', source: 'post' })}
@@ -481,7 +503,7 @@ async function loadBodies(posts) {
     console.log('  ℹ 無 CF_API_BASE/CF_SERVICE_TOKEN，沿用既有靜態頁內文');
   }
   for (const p of posts) {
-    if (!map[p.id]) { const b = existingBody(p); if (b) map[p.id] = b; }
+    if (!map[p.id]) { const b = existingBody(p); if (b) map[p.id] = fixText(b); }
   }
   return map;
 }
@@ -495,6 +517,9 @@ function updateSitemap(posts) {
   xml += `  <url>\n    <loc>${SITE_URL}/podcast.html</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
   xml += `  <url>\n    <loc>${SITE_URL}/about/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n`;
   xml += `  <url>\n    <loc>${SITE_URL}/faq/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>\n`;
+  for (const [p, pr] of [['collab', '0.6'], ['privacy', '0.2']]) {
+    xml += `  <url>\n    <loc>${SITE_URL}/${p}/</loc>\n    <changefreq>monthly</changefreq>\n    <priority>${pr}</priority>\n  </url>\n`;
+  }
   if (fs.existsSync(path.join(ROOT, 'glossary', 'index.html'))) {
     xml += `  <url>\n    <loc>${SITE_URL}/glossary/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n`;
   }
@@ -918,11 +943,18 @@ async function main() {
   fs.writeFileSync(path.join(ROOT, '404.html'), pages.generate404(ctx));
   fs.mkdirSync(path.join(ROOT, 'about'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'about', 'index.html'), pages.generateAboutPage(ctx));
+  for (const [dir, gen] of [['collab', pages.generateCollabPage], ['privacy', pages.generatePrivacyPage], ['newsletter-sample', pages.generateNewsletterSamplePage]]) {
+    fs.mkdirSync(path.join(ROOT, dir), { recursive: true });
+    fs.writeFileSync(path.join(ROOT, dir, 'index.html'), gen(ctx));
+  }
   // 單集資料：episodes.json 補上對應文章；episodes-lite.json 給首頁／Podcast 頁（不含完整簡介）
   fs.writeFileSync(path.join(ROOT, 'episodes.json'), JSON.stringify({ ...epData, episodes }));
   fs.writeFileSync(path.join(ROOT, 'episodes-lite.json'), JSON.stringify({ episodes: pages.episodesLite(episodes) }));
   fs.writeFileSync(path.join(ROOT, 'search-index.json'), JSON.stringify(pages.searchIndex(visible, episodes)));
   console.log(`  ✓ 首頁、Podcast（${episodes.length} 集，${episodes.filter((e) => e.post).length} 集有對應文章）、搜尋、404\n`);
+
+  // 5. 內容檢查：改不掉的簡體字、單集編號重複 → 警告（CI 會顯示成 annotation），不擋建置
+  reportContent({ posts, bodies, episodes });
 
   console.log('✅ 建置完成！\n');
 }

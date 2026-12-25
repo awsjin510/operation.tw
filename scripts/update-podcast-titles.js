@@ -34,7 +34,7 @@ if (!DRY_RUN && (!CF_API_BASE || !CF_SERVICE_TOKEN)) {
   process.exit(1);
 }
 
-const { episodeCode } = require('./lib/episode');
+const { episodeCode, fixEpisodeTitle } = require('./lib/episode');
 
 function fetchWithTimeout(url, opts = {}, ms = 30000) {
   const ctrl = new AbortController();
@@ -51,7 +51,8 @@ async function main() {
   const guidToCode = {};
   for (const item of feed.items) {
     const guid = item.guid || item.id || item.link || item.title;
-    guidToCode[guid] = episodeCode(item.title);
+    const day = item.isoDate ? item.isoDate.slice(0, 10) : '';
+    guidToCode[guid] = episodeCode(fixEpisodeTitle(item.title, day));
   }
   console.log(`  ✓ RSS 取得 ${feed.items.length} 集`);
 
@@ -77,7 +78,7 @@ async function main() {
     }
     // 已帶錯誤集數碼（例：AI45 的文章寫成 AI44｜…）→ 換掉舊碼，不要疊成 AI45｜AI44｜…
     const wrong = episodeCode(cur);
-    const base = wrong ? cur.trim().replace(/^[A-Za-z]{1,6}\d{1,4}\s*[_|｜\-:：．.]?\s*/, '') : cur;
+    const base = wrong ? cur.trim().replace(/^[A-Za-z]{1,6}\d{1,4}[A-Z]?\s*[_|｜\-:：．.]?\s*/, '') : cur;
     const next = `${code}${SEP}${base}`;
     if (DRY_RUN) {
       console.log(`  [DRY] #${postId}  ${cur}  →  ${next}`);

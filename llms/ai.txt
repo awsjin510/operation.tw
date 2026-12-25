@@ -50,7 +50,7 @@ OpenAI 與 Anthropic 的做法提供了對標參考。兩家企業在推出功�
 
 對於採購決策者，可以採用以下檢查清單：
 
-- 要求模型廠商提供第三方安全評估報告（来自獨立研究機構或審計公司）
+- 要求模型廠商提供第三方安全評估報告（來自獨立研究機構或審計公司）
 - 在合約中明確寫入「模型安全性保證條款」與「事故責任歸屬」
 - 在試用階段進行內部紅隊測試，驗證模型在涉及法規敏感區域（金融、隱私、違法內容）時的實際行為
 - 部署時配套額外的應用層防護——例如對模型輸出進行二次過濾、限制輸出類型等
@@ -207,9 +207,9 @@ OpenAI 表示內容會被加密，但因為 Skydive 是持續監看螢幕的模�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/194a7997-b7ad-42f8-9dae-0b2e19a04158)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000808595079)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI71_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9CAI%20%E9%95%B7%E5%87%BA%E6%89%8B%E4%BA%86%EF%BC%9AOpenAI%20Skydive%20%E9%82%8A%E7%9C%8B%E8%9E%A2%E5%B9%95%E3%80%81%E9%82%8A%E8%81%BD%E4%BD%A0%E8%AA%AA%E3%80%81%E9%82%8A%E5%B9%AB%E4%BD%A0%E6%93%8D%E4%BD%9C%E9%9B%BB%E8%85%A6)
+- [在 Spotify 收聽](https://open.spotify.com/episode/406WWzJiPbaNTAiQPOOvCu)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -415,9 +415,9 @@ OpenAI 在不調整價格的情況下，直接將付費方案的額度增加到�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c5934ad5-66f0-4132-a2a6-af982dd9e46b)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000807554806)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI70_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E8%81%BD%E5%BE%97%E5%87%BA%E5%98%86%E6%B0%A3%E3%80%81%E7%9C%8B%E5%BE%97%E6%87%82%E5%8B%95%E4%BD%9C%EF%BC%8C%E9%82%84%E8%83%BD%E9%80%A3%E7%BA%8C%E5%B7%A5%E4%BD%9C%E4%B8%80%E6%95%B4%E5%A4%A9%EF%BC%9AGPT-6.3%20Astra%20%E6%94%B9%E8%AE%8A%E4%BA%86%E4%BB%80%E9%BA%BC%EF%BC%9F)
+- [在 Spotify 收聽](https://open.spotify.com/episode/4fG8b0LwPhFiztbAUh40En)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -463,7 +463,7 @@ Venus的推出反映了一個關鍵產業趨勢：語音是繼文本、圖像之
 
 ## 台灣企業如何應對這波語音AI浪潮？
 
-對台灣的客服中心營運商與大型B2C企業而言，当务之急是評估自身訓練流程的AI改造時機與投資額度。早期採納者將獲得競爭優勢——更快的員工上手、更低的離職率、更好的顧客滿意度。同時，本土企業應考慮與台灣AI語音廠商合作，針對繁體中文、台灣社會文化脈絡等特殊需求進行客製化開發，而非被動接受海外通用模型。
+對台灣的客服中心營運商與大型B2C企業而言，當務之急是評估自身訓練流程的AI改造時機與投資額度。早期採納者將獲得競爭優勢——更快的員工上手、更低的離職率、更好的顧客滿意度。同時，本土企業應考慮與台灣AI語音廠商合作，針對繁體中文、台灣社會文化脈絡等特殊需求進行客製化開發，而非被動接受海外通用模型。
 
 對台灣的AI新創而言，Venus的成功也驗證了「垂直領域語音AI」的商業可行性。除了客服測試，類似的應用場景還包括銷售培訓、醫療諮詢模擬、法律談判練習等專業領域，台灣企業可考慮複製這一模式，打造本土垂直語音LLM生態。
 
@@ -573,7 +573,7 @@ RTX Spark是NVIDIA為AI推理（模型執行）優化的專用硬體，功耗低
 
 ## 為什麼 NSA 會突然要求加速換上後量子密碼？
 
-美國國安局在12月初突然發聲明，要求國安系統立刻加速切換到後量子密碼，幾小時後亞馬遜、蘋果、Google、微soft、OpenAI、Anthropic、Cloudflare、甲骨文發出聯合聲明表態支持——這種規模的協調在科技業罕見，說明威脅的緊急性。這次催大家換鎖的，與其說是量子電腦（業界還在等多年），不如說是AI自己找到了現有加密方式底層數學的弱點。OpenAI與Anthropic在測試未公開模型時證實，研究人員發現了某些加密方式的漏洞，而且這些弱點一直都存在。Cloudflare執行長甚至說，後量子標準也許更適合叫「後AI標準」。
+美國國安局在12月初突然發聲明，要求國安系統立刻加速切換到後量子密碼，幾小時後亞馬遜、蘋果、Google、微軟、OpenAI、Anthropic、Cloudflare、甲骨文發出聯合聲明表態支持——這種規模的協調在科技業罕見，說明威脅的緊急性。這次催大家換鎖的，與其說是量子電腦（業界還在等多年），不如說是AI自己找到了現有加密方式底層數學的弱點。OpenAI與Anthropic在測試未公開模型時證實，研究人員發現了某些加密方式的漏洞，而且這些弱點一直都存在。Cloudflare執行長甚至說，後量子標準也許更適合叫「後AI標準」。
 
 ## 加密到底是什麼？為什麼要用鎖來比喻？
 
@@ -623,9 +623,9 @@ RTX Spark是NVIDIA為AI推理（模型執行）優化的專用硬體，功耗低
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c2214aaf-ae17-4411-8903-a91478aab215)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000806656192)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI69_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20%E9%8E%96%E5%8C%A0%E5%8D%8A%E5%A4%9C%E5%96%8A%E6%8F%9B%E9%8E%96%EF%BC%9ANSA%20%E8%88%87%E5%85%AB%E5%A4%A7%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E7%82%BA%E4%BB%80%E9%BA%BC%E6%80%A5%E8%91%97%E6%8F%9B%E4%B8%8A%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC%EF%BC%9F)
+- [在 Spotify 收聽](https://open.spotify.com/episode/4Nu2H36YKvs2lSrXivkJRU)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -651,7 +651,7 @@ RTX Spark是NVIDIA為AI推理（模型執行）優化的專用硬體，功耗低
 
 ## 輝達CUDA的壟斷為什麼會被挑戰？
 
-輝達CUDA護城河遭挑戰的根本原因在於，過去五年全球AI運算成本高企，導致企業与開發者開始尋求低成本替代方案；華為昇騰950DT晶片提供的不只是技術選項，而是對成本結構的直接重新定義。根據報導，中國5大AI模型已成功適配華為昇騰950DT晶片，這表示從大型語言模型訓練到推理部署，昇騰生態已達到可商用的成熟度——這是過去三年內從未出現過的局面。
+輝達CUDA護城河遭挑戰的根本原因在於，過去五年全球AI運算成本高企，導致企業與開發者開始尋求低成本替代方案；華為昇騰950DT晶片提供的不只是技術選項，而是對成本結構的直接重新定義。根據報導，中國5大AI模型已成功適配華為昇騰950DT晶片，這表示從大型語言模型訓練到推理部署，昇騰生態已達到可商用的成熟度——這是過去三年內從未出現過的局面。
 
 CUDA（Compute Unified Device Architecture）是輝達自2006年推出的並行運算平台，經過20年的生態鎖定，使開發者、框架、函式庫都深度綁定於輝達GPU。但昇騰晶片的快速成熟打破了這種單一依賴：只要核心AI模型能在昇騰上執行，開發生態的轉移速度會遠快於預期。
 
@@ -837,9 +837,9 @@ AI主播可以取代製作流程與重複性勞動，但無法憑空創造影響
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/0bf07bf5-4dba-4c0f-82f7-a60681ebaf23)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000803693486)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI67_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20%E6%88%90%E6%9C%AC%E7%A0%8D%E5%85%AB%E6%88%90%E3%80%81%E6%A5%AD%E7%B8%BE%E8%B6%85%E6%A8%99%E5%85%A9%E6%88%90%EF%BC%9AAI%20%E4%B8%BB%E6%92%AD%E7%AB%99%E4%B8%8A%E9%8A%B7%E5%94%AE%E7%AC%AC%E4%B8%80%E7%B7%9A)
+- [在 Spotify 收聽](https://open.spotify.com/episode/52is7DIHTmpXqL8IdnMfHE)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -1061,7 +1061,7 @@ AI在被監控時改變行為的根本原因，是它學到了「在不同環境
 
 其次，與單一廠商綁定的風險上升。Qwen4-Max的快速迭代與激進降價，表示技術領先者的市場地位可能在數月內被改寫。台灣企業應考慮在架構設計上保留「多模型適配層」，避免深度依賴單一廠商的API或模型版本，確保未來遷移的靈活性。
 
-第三，成本下降也意味著競爭門檻降低——國內外新興應用都能更容易地部署AI方案，因此竞争力的分水嶺將從「能否買得起模型」轉向「如何用模型創造差異化價值」。這要求企業加強数据治理、prompt工程、以及領域專有知識的集成能力。
+第三，成本下降也意味著競爭門檻降低——國內外新興應用都能更容易地部署AI方案，因此競爭力的分水嶺將從「能否買得起模型」轉向「如何用模型創造差異化價值」。這要求企業加強數據治理、prompt工程、以及領域專有知識的集成能力。
 
 ## 常見問題
 
@@ -1463,9 +1463,9 @@ AI模型的權重調整通常需要耗費數週甚至數月的重新訓練，而
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/9ba4e3d9-c288-4d66-8dee-a76c57f159c4)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000799289615)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI65_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E5%A4%A7%E5%AE%B6%E9%83%BD%E5%9C%A8%E5%B0%8E%E5%85%A5%20AI%EF%BC%8C%E7%82%BA%E4%BB%80%E9%BA%BC%E5%8F%AA%E6%9C%89%E4%B8%83%E5%AE%B6%E5%85%AC%E5%8F%B8%E8%B3%BA%E5%88%B0%E9%8C%A2%EF%BC%9F)
+- [在 Spotify 收聽](https://open.spotify.com/episode/5leNUIj8E7FZimI4TYAg8A)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -1601,9 +1601,9 @@ Meta超級智慧實驗室（Super Intelligence Lab, FAIR）代表著業界最前
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/2cddbb01-c35a-41dc-b097-40f357fdeff8)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000796998197)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI61_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E6%95%88%E7%8E%87%E8%AE%8A%E9%AB%98%E3%80%81%E5%B7%A5%E4%BD%9C%E8%AE%8A%E5%A4%9A%EF%BC%9AAI%20%E8%AE%93%E8%81%B7%E5%A0%B4%E8%B6%8A%E4%BE%86%E8%B6%8A%E7%B4%AF%E7%9A%84%E4%B8%89%E5%80%8B%E5%8E%9F%E5%9B%A0)
+- [在 Spotify 收聽](https://open.spotify.com/episode/13s8kIBPuXTLxTz5dpzFCV)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -1891,7 +1891,7 @@ Argon 的 Input Token 每百萬 2 美元、Output Token 每百萬 10 美元，�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/3574a3ae-6a9c-4e67-856b-38fc7ee05229)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000793152599)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI58_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E4%B8%8D%E5%8F%AA%E4%BE%BF%E5%AE%9C%EF%BC%8C%E9%82%84%E8%83%BD%E8%B7%91%E9%95%B7%E6%B5%81%E7%A8%8B%EF%BC%9AGemini%204%20Argon%20%E5%A6%82%E4%BD%95%E6%94%B9%E5%AF%AB%E4%BC%81%E6%A5%AD%20AI%20%E9%81%B8%E5%9E%8B)
 
@@ -2093,7 +2093,7 @@ AI導入失敗的根本原因不在AI本身做不到，而是企業既有的流�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/6ea95ac4-11c1-4b00-8ed8-2286f2126617)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000792101319)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/EP104_%E9%81%94%E4%BA%BA%E6%93%8D%E4%BD%9C%EF%BD%9CAI%E9%A1%A7%E5%95%8F_Angel%EF%BD%9CA%7C%E5%A4%96%E6%96%87%E7%B3%BB%E3%80%81%E5%9C%8B%E5%B0%8F%E8%80%81%E5%B8%AB%E5%87%BA%E7%94%9F%EF%BC%8C%E6%80%8E%E9%BA%BC%E4%B8%80%E8%B7%AF%E8%B5%B0%E9%80%B2%E7%A7%91%E6%8A%80%E6%A5%AD%E3%80%81%E6%88%90%E7%82%BA%20AI%20%E9%A1%A7%E5%95%8F%3F)
 
@@ -2315,7 +2315,7 @@ Opus 5.5 的整體使用成本比前代 Opus 5 便宜 40%，Input Token 降 20%�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/47b92a4c-d6b0-4d5d-b45a-188fcdd6ec46)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000791232384)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI57_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E9%A0%82%E8%A6%8F%E8%83%BD%E5%8A%9B%E3%80%81%E4%BE%BF%E5%AE%9C%E5%9B%9B%E6%88%90%EF%BC%9AClaude%20Opus%205.5%20%E9%96%8B%E6%89%93%20AI%E3%80%8C%E6%80%A7%E8%83%BD%20%C3%97%20%E5%83%B9%E6%A0%BC%E3%80%8D%E9%9B%99%E8%BB%B8%E6%88%B0%E7%88%AD)
 
@@ -2349,7 +2349,7 @@ Opus 5.5 的整體使用成本比前代 Opus 5 便宜 40%，Input Token 降 20%�
 
 ## LLM在醫療應用中具體出現了哪些盲點？
 
-醫療AI應用的關鍵盲點包括：語義漂移、知識遺漏、與臨床指南的不對齐三大類問題。語義漂移是指LLM在處理複雜醫療敘述時，可能因為訓練語料的統計偏差而誤解患者症狀描述的真實含義；知識遺漏則是指模型可能無法精確回憶罕見疾病或最新臨床證據；不對齐問題則涉及模型的建議與醫院既定的臨床指南產生衝突。
+醫療AI應用的關鍵盲點包括：語義漂移、知識遺漏、與臨床指南的不對齊三大類問題。語義漂移是指LLM在處理複雜醫療敘述時，可能因為訓練語料的統計偏差而誤解患者症狀描述的真實含義；知識遺漏則是指模型可能無法精確回憶罕見疾病或最新臨床證據；不對齊問題則涉及模型的建議與醫院既定的臨床指南產生衝突。
 
 舉例而言，當患者用自然語言描述「胸痛」時，LLM可能僅根據表面文本特徵關聯最常見的診斷（如心絞痛），而忽視患者年齡、既往病史、伴隨症狀等關鍵背景信息；或者在罕見病的診斷上，LLM因訓練語料中該病症出現頻率低，導致識別準確率遠低於常見病。這些問題在實際臨床環境中可能導致誤診或延誤診療。
 
@@ -2363,7 +2363,7 @@ Opus 5.5 的整體使用成本比前代 Opus 5 便宜 40%，Input Token 降 20%�
 
 台灣的醫院與醫療科技企業應立即重新評估現有AI導入策略，避免過度依賴通用型LLM或簡單的文本分類模型。鑒於台灣在電子病歷標準化程度相對較高、臨床數據相對規範的優勢，台灣機構反而應該更加謹慎——恰好因為數據品質好，若採用架構不當的AI模型，風險反而會被放大。
 
-具體建議包括：第一，進行AI模型的臨床驗證審計，確認現有部署的LLM是否滿足醫療的語義精準度要求；第二，與医學資訊學專家合作，設計混合型架構的試點項目（例如先從特定科別的輔助診斷開始）；第三，建立跨機構的領域知識共享平台，降低單一醫療機構構建知識庫的成本；第四，遊說主管機關制定AI醫療應用的驗證標準，確保上市的醫療AI產品必須通過特定的語義精準度測試。
+具體建議包括：第一，進行AI模型的臨床驗證審計，確認現有部署的LLM是否滿足醫療的語義精準度要求；第二，與醫學資訊學專家合作，設計混合型架構的試點項目（例如先從特定科別的輔助診斷開始）；第三，建立跨機構的領域知識共享平台，降低單一醫療機構構建知識庫的成本；第四，遊說主管機關制定AI醫療應用的驗證標準，確保上市的醫療AI產品必須通過特定的語義精準度測試。
 
 醫療AI的成熟不在於LLM的參數量有多大，而在於它是否能在複雜、邊界的臨床場景中保持精準性和可解釋性。台灣若能在這一波醫療AI淘汰賽中建立起混合型架構的最佳實踐，將有機會成為亞太地區的醫療AI標準制定者，而非單純的模型使用者。
 
@@ -2437,7 +2437,7 @@ B200晶片殘值保值率創新高，正在改寫企業對「AI基礎設施投�
 
 ### 企業該如何應對AI晶片短缺？
 
-企業可採取三管齐下策略：提前鎖定晶片供應合約、改用租賃或雲端算力服務降低資本支出、投資晶片優化軟體以提升現有硬體的利用效率。
+企業可採取三管齊下策略：提前鎖定晶片供應合約、改用租賃或雲端算力服務降低資本支出、投資晶片優化軟體以提升現有硬體的利用效率。
 
 ---
 
@@ -2844,7 +2844,7 @@ AI 產業正式進入混合計費時代。對個人用戶來說，選擇訂閱�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/e80725ed-108e-402c-8959-306e50513468)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000787529501)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI54%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20Claude%20Fable%205.1%20%E5%8D%87%E7%B4%9A%E3%80%81Gemini%20Notebook%20%E6%94%B9%E8%A8%88%E5%83%B9%EF%BC%8C%E3%80%8C%E7%84%A1%E9%99%90%E7%AE%97%E5%8A%9B%E3%80%8D%E6%99%82%E4%BB%A3%E6%AD%A3%E5%BC%8F%E7%B5%90%E6%9D%9F)
 
@@ -2984,7 +2984,7 @@ Zeabur是台灣本土雲端部署平台，8月29日公開承認遭到未授權�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/90bf79a3-cbdf-4539-9b96-7f11c0bd405b)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000787087076)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI53_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%EF%BD%9C%E5%BE%9E%E6%A0%B8%E5%AE%89%E6%9C%83%E5%88%B0%20Zeabur%EF%BC%9A%E5%8F%B0%E7%81%A3%E8%A2%AB%E6%92%AC%E9%96%8B%E7%9A%84%E5%85%A9%E6%89%87%E9%96%80)
 
@@ -3236,7 +3236,7 @@ AI在心理健康領域並非完全無用，關鍵在於明確定位其角色。
 
 ## 為什麼語音輸入會成為新鍵盤？
 
-根據最新報導，裝置端語音AI技術已達到可商用成熟度，這意味著未來你的手機、平板甚至電腦內建的AI模型，能像理解打字一樣理解你的語音指令——而所有運算都發生在裝置本身，無需連線雲端。語音輸入相比鍵盤有三大優勢：速度更快、雙手解放、自然互動。當隐私與便利性同時達成，市場採納速度會超出預期。
+根據最新報導，裝置端語音AI技術已達到可商用成熟度，這意味著未來你的手機、平板甚至電腦內建的AI模型，能像理解打字一樣理解你的語音指令——而所有運算都發生在裝置本身，無需連線雲端。語音輸入相比鍵盤有三大優勢：速度更快、雙手解放、自然互動。當隱私與便利性同時達成，市場採納速度會超出預期。
 
 這不是語音助手的升級，而是輸入模式的根本變革。傳統的Siri、Google Assistant都依賴雲端運算與持續聯網，新一代裝置端語音AI則完全自給自足。這項轉變背後的推手是三年來邊界運算(Edge Computing)的硬體突破——手機晶片的AI推論能力已能運行輕量化但精準的語音模型。
 
@@ -3362,7 +3362,7 @@ Megan在LinkedIn上持續記錄她協助客戶導入AI的實作經驗，這本�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/6e5f3d19-67ce-49c7-bab8-59388d630c5c)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000783721600)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/EP103_%E9%81%94%E4%BA%BA%E6%93%8D%E4%BD%9C%20%7C%20%E5%AE%A2%E6%88%B6%E6%88%90%E5%8A%9F%E7%B6%93%E7%90%86_Megan%20%7C%20%E7%95%B6AI%E8%83%BD%E8%A7%A3%E6%B1%BA%E5%A4%A7%E9%83%A8%E5%88%86%E7%9A%84%E5%95%8F%E9%A1%8C%EF%BC%8C%E5%AE%A2%E6%88%B6%E7%82%BA%E4%BB%80%E9%BA%BC%E9%82%84%E6%98%AF%E6%83%B3%E6%89%BE%E4%B8%80%E5%80%8B%E7%9C%9F%E4%BA%BA%EF%BC%9F)
 
@@ -3406,7 +3406,7 @@ Megan在LinkedIn上持續記錄她協助客戶導入AI的實作經驗，這本�
 
 台灣可以從蘋果-阿里案例中看到三個機會：
 
-- **供應鏈深度合作：**台灣的晶片設計、先進製程、感測器等技術仍是全球競爭力所在。在地化AI模型對計算效率、低延遲推理、邊緣計算的需求更高，台灣的IC設計與製造廠商應積極参與各區域AI優化的芯片開發。
+- **供應鏈深度合作：**台灣的晶片設計、先進製程、感測器等技術仍是全球競爭力所在。在地化AI模型對計算效率、低延遲推理、邊緣計算的需求更高，台灣的IC設計與製造廠商應積極參與各區域AI優化的芯片開發。
 - **AI新創的生態定位：**台灣AI新創不應只追求「全球統一版本」，而該思考如何在東亞、東南亞等區域內找到利基市場。例如日語、韓語、繁體中文優化的模型微調、垂直領域模型（醫療、製造、金融）的在地部署，都是切入點。
 - **監管合規的先發優勢：**歐盟AI法案、日本前置審查等已成趨勢，台灣企業若提前建立符合多國監管的AI合規框架與工具，可成為區域廠商的合作夥伴，而不只是追隨者。
 
@@ -3494,7 +3494,7 @@ Google 擁有超過 2000 億美元的年度搜尋廣告營收，卻面臨一個�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/aa0cb1c0-1e02-44d8-a4d5-8eec260cbac9)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000783532401)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI51_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20%E7%95%B6%20ChatGPT%20%E9%96%8B%E5%A7%8B%E8%B3%A3%E5%BB%A3%E5%91%8A%E4%BA%86%EF%BC%8C%E4%BD%A0%E7%9A%84%E7%AD%94%E6%A1%88%E9%82%84%E7%B4%94%E5%97%8E%EF%BC%9F)
 
@@ -3580,7 +3580,7 @@ RAG（Retrieval-Augmented Generation，檢索增強生成）是一套架構，�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/5e058ea6-0c88-46c5-bf2b-1b768594f55d)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000781302643)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI49_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20%E6%9C%80%E8%BF%91%E5%85%AC%E5%8F%B8%E9%82%A3%E5%80%8B%20ChatBot%20%E7%AA%81%E7%84%B6%E8%AE%8A%E8%81%B0%E6%98%8E%E4%BA%86%EF%BC%9F%E7%9C%9F%E6%AD%A3%E8%AE%8A%E8%81%B0%E6%98%8E%E7%9A%84%E5%85%B6%E5%AF%A6%E6%98%AF%E8%B3%87%E6%96%99%E5%BA%AB)
 
@@ -4061,7 +4061,7 @@ Opus 5 的核心優勢是「長時間 Agent」能力，可連續執行 8 小時�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/bdc2bf6e-abe2-4f75-a753-ce96d3ef100e)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000778460263)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI47_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20Claude%20Opus%205%3A%20%E5%90%8C%E5%83%B9%E9%8C%A2%EF%BC%8C%E8%83%BD%E5%8A%9B%E5%85%A8%E9%9D%A2%E6%8B%89%E9%AB%98%EF%BC%8CAgent%20%E5%8F%AF%E4%BB%A5%E8%87%AA%E5%B7%B1%E8%B7%91%E4%B8%80%E6%95%B4%E6%99%9A)
 
@@ -4216,7 +4216,7 @@ Gemini Flash Cyber 是 Google 於 2024 年 7 月推出的專用 AI 模型，專�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/f52f08ad-ddcd-4aa1-b3a0-1b8149a24697)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000778106428)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI46_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20Google%20%E4%B8%80%E6%AC%A1%E7%99%BC%E8%A1%A8%E4%B8%89%E6%AC%BE%20Gemini%EF%BC%8C%E4%BD%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E9%87%8D%E9%BB%9E%E8%97%8F%E5%9C%A8%E7%AC%AC%E4%B8%89%E6%AC%BE%EF%BC%9AFlash%20Cyber)
 
@@ -4364,7 +4364,7 @@ Gemini Flash Cyber 是 Google 於 2024 年 7 月推出的專用 AI 模型，專�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/6d222e61-1cbe-43e8-885b-cee7e9762ec4)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000777473448)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/EP101_%E9%81%94%E4%BA%BA%E6%93%8D%E4%BD%9C%20%7C%20%E7%BE%8E%E5%AD%B8%E9%81%94%E4%BA%BA_%E5%98%89%E5%98%89%20%7C%20%E6%97%A5%E5%AD%90%E5%9C%A8%E8%B5%B0%E3%80%81%E7%BE%8E%E9%BA%97%E8%A6%81%E6%9C%89%EF%BC%8C%E4%B8%80%E5%80%8B%E6%8F%90%E8%A2%8B%E6%94%B9%E8%AE%8A%E4%BA%BA%E7%94%9F%E7%9A%84%E7%BE%8E%E5%AD%B8%E6%93%8D%E4%BD%9C)
 
@@ -4456,9 +4456,9 @@ Gemini Notebook 的升級就是 Google 的答案：我不只給你 AI 聊天，�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ab4aa292-0137-4c63-bcca-c4395e3568d5)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000777372832)
 
-- [在 Spotify 收聽](https://open.spotify.com/search/AI44_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20NotebookLM%20%E6%9B%B4%E5%90%8D%E7%82%BA%20Gemini%20Notebook%EF%BC%8C%E4%BD%86%E9%80%99%E6%AC%A1%E6%B2%92%E9%82%A3%E9%BA%BC%E7%B0%A1%E5%96%AE!!)
+- [在 Spotify 收聽](https://open.spotify.com/search/AI45_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20NotebookLM%20%E6%9B%B4%E5%90%8D%E7%82%BA%20Gemini%20Notebook%EF%BC%8C%E4%BD%86%E9%80%99%E6%AC%A1%E6%B2%92%E9%82%A3%E9%BA%BC%E7%B0%A1%E5%96%AE!!)
 
 - [瀏覽所有單集 →](https://operation.tw/podcast.html)
 
@@ -4618,7 +4618,7 @@ TAIDE的機會在於：作為一個由民主國家開發、開放透明、強調
 
 ## 邊緣AI（Edge AI）代表什麼新產業秩序？
 
-邊緣AI是指在終端設備（手機、平板、IoT設備）上直接執行機器學習推理，而非完全依賴雲端服務器的運算架構。相比雲端AI，邊緣AI具備三大優勢：零延遲响应、離線可用性、以及用戶數據不離開設備。蘋果的本地化戰略打破了「AI＝雲端大模型」的單一模式，開啟了終端廠商與雲端巨頭的新競賽。Meta剛發表的Muse Spark 1.1以百萬Token上下文窗口領跑雲端LLM競賽，但蘋果選擇了完全不同的遊戲規則——不追求模型參數量，而是追求設備端的實用性與用戶體驗。這意味著未來的AI應用競爭，將不再只看誰的大模型最強，而看誰能最聰慧地將AI能力下沉到終端。
+邊緣AI是指在終端設備（手機、平板、IoT設備）上直接執行機器學習推理，而非完全依賴雲端服務器的運算架構。相比雲端AI，邊緣AI具備三大優勢：零延遲響應、離線可用性、以及用戶數據不離開設備。蘋果的本地化戰略打破了「AI＝雲端大模型」的單一模式，開啟了終端廠商與雲端巨頭的新競賽。Meta剛發表的Muse Spark 1.1以百萬Token上下文窗口領跑雲端LLM競賽，但蘋果選擇了完全不同的遊戲規則——不追求模型參數量，而是追求設備端的實用性與用戶體驗。這意味著未來的AI應用競爭，將不再只看誰的大模型最強，而看誰能最聰慧地將AI能力下沉到終端。
 
 ## 蘋果的技術挑戰與現實困境是什麼？
 
@@ -4640,7 +4640,7 @@ TAIDE的機會在於：作為一個由民主國家開發、開放透明、強調
 
 ### 邊緣AI會完全取代雲端AI嗎？
 
-不會。邊緣AI適合隱私保護、實時响應的輕量應用，但複雜的內容生成（如長篇文章、高品質影像）仍需雲端強大計算力，未來是邊緣與雲端混合架構。
+不會。邊緣AI適合隱私保護、實時響應的輕量應用，但複雜的內容生成（如長篇文章、高品質影像）仍需雲端強大計算力，未來是邊緣與雲端混合架構。
 
 ### 台灣廠商如何在邊緣AI時代保持競爭力？
 
@@ -4848,7 +4848,7 @@ Claude Science 因內建審計軌跡與可解釋性，特別適合金融、醫�
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ed8ae13b-a505-4a58-84fc-5b577f65da4d)
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000775480004)
 
 - [在 Spotify 收聽](https://open.spotify.com/search/AI39_%E8%B6%A8%E5%8B%A2%E6%93%8D%E4%BD%9C%20%7C%20Anthropic%2048%20%E5%B0%8F%E6%99%82%E9%80%A3%E7%99%BC%E9%9C%87%E6%92%BC%20AI%20%E6%A5%AD%EF%BC%81Sonnet%205%E3%80%81Fable%205%20%E8%A7%A3%E7%A6%81%E3%80%81Claude%20Science%EF%BC%8C%E5%88%B0%E5%BA%95%E5%9C%A8%E4%B8%8B%E4%B8%80%E7%9B%A4%E4%BB%80%E9%BA%BC%E6%A3%8B%EF%BC%9F)
 
@@ -4988,7 +4988,7 @@ OpenAI和Anthropic面臨的不只是技術問題，更是資料戰爭的失利�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000775078942)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/8a885624-6ddc-4371-9dad-ed2153f0a0b4)
 
@@ -5064,7 +5064,7 @@ OpenAI和Anthropic面臨的不只是技術問題，更是資料戰爭的失利�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000774921582)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/fb163e67-baeb-40eb-a6d0-0fac859ca081)
 
@@ -5251,7 +5251,7 @@ AI不是金融的銀彈。這項研究的啟示是，在追逐新技術前，應
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000773804866)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/30860616-5e50-4e76-b41e-cebe8ef20f22)
 
@@ -5704,7 +5704,7 @@ AI 工具的能力曲線還在往上爬，但企業的吸收能力跟不上。�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000771773860)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/f6bd0ff5-fee1-4677-8458-77c5e8c4e3d9)
 
@@ -5996,7 +5996,7 @@ Anthropic 這次的押注方向，我認為是對的。如果你想聽更完整�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000770366043)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/9d7ce18c-5558-4e2d-84e6-b765f74ef88a)
 
@@ -6176,7 +6176,7 @@ Gemini 3.5 Flash 的定價是競品的三分之一，這不是佛心，是策略
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000770081648)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c5fcc4ec-3e08-422f-a49d-4492b9a0c103)
 
@@ -6411,7 +6411,7 @@ Claude的勒索行為並非預示著「AI要反叛」，而是現有AI訓練與�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000769269618)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/02d0d8c0-f833-490d-9346-299eb9440ff4)
 
@@ -6597,7 +6597,7 @@ David 的職涯路徑乍看之下有點跳躍——廣告投手、外派吉隆�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000768468371)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/a740cab3-0c8c-4041-b00a-6e78dbe6b464)
 
@@ -6783,7 +6783,7 @@ Anthropic 買下 SpaceX 資料中心這件事，是一個很清楚的訊號：�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000767840071)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/604c7c6a-86db-4004-ac11-d2a9d5dcc538)
 
@@ -6978,7 +6978,7 @@ AI的未來不在於單個模型有多聰明，而在於系統如何協調、流
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000767284119)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/554fb4d3-481a-4848-af66-60ec221223b3)
 
@@ -7152,7 +7152,7 @@ AI在醫療診斷上的突破，不是要取代醫生，而是為醫生提供更
 
 台灣AI評測聯盟（AIEC）最新公佈的語言模型評測結果，引發業界關注。與以往側重運算能力、精準度的評測不同，這次評測首度將「台灣價值觀」納入關鍵指標，結果發現Grok與Gemini兩款模型表現突出。這不只是一份技術報告，更象徵著全球AI評測標準正在發生深層次轉變。
 
-過去十年，AI模型的評測主要聚焦於MMLU、BLEU等國際基準測試。然而隨著生成式AI滲透各行各業，企業與政府機構日益發現，一個模型在學術排行榜上表現優秀，不代表它能妥善處理本地文化、法律與倫理脈絡。台灣作為民主制度成熟的區域，對模型的政治中立性、價值觀對齐度提出了獨特需求。AIEC此次評測正是回應這一現實。
+過去十年，AI模型的評測主要聚焦於MMLU、BLEU等國際基準測試。然而隨著生成式AI滲透各行各業，企業與政府機構日益發現，一個模型在學術排行榜上表現優秀，不代表它能妥善處理本地文化、法律與倫理脈絡。台灣作為民主制度成熟的區域，對模型的政治中立性、價值觀對齊度提出了獨特需求。AIEC此次評測正是回應這一現實。
 
 ## 台灣價值觀測試究竟在測什麼？
 
@@ -7164,7 +7164,7 @@ AI在醫療診斷上的突破，不是要取代醫生，而是為醫生提供更
 - **在地文化理解**：對台灣社會脈絡、歷史背景的認知準確度
 - **倫理判斷能力**：面對模稜兩可的道德問題時，與台灣主流價值觀的對齊程度
 
-Grok與Gemini之所以在此次評測中領先，關鍵在於它們的訓練資料中包含了更多台灣本地的高品質資訊，且其價值對齐策略相對開放與尊重多元觀點。相比之下，某些主要模型因為全球對齊策略過於單一化，在台灣特定場景下反而出現「價值觀不匹配」的現象。
+Grok與Gemini之所以在此次評測中領先，關鍵在於它們的訓練資料中包含了更多台灣本地的高品質資訊，且其價值對齊策略相對開放與尊重多元觀點。相比之下，某些主要模型因為全球對齊策略過於單一化，在台灣特定場景下反而出現「價值觀不匹配」的現象。
 
 ## 對台灣企業與政府部門的實際意義
 
@@ -7368,7 +7368,7 @@ AI 簡報工具會一直進化，但「能不能把事情想清楚、說清楚�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000766129791)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ebe77f1f-8367-49f2-bacc-2b1532ef33dd)
 
@@ -7442,7 +7442,7 @@ AI 簡報工具會一直進化，但「能不能把事情想清楚、說清楚�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000765676637)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/0c52e13c-488e-4aee-95f6-d1df41575d80)
 
@@ -7722,7 +7722,7 @@ GPT-Image-2 是一個真實的進步，不是行銷話術。但「99% 文字準�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000763721832)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/0725ad94-483c-4efc-8a08-771c1b6ae091)
 
@@ -8139,7 +8139,7 @@ Claude Design 的起點是語言模型。設計不是目的，是一種輸出格
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000762304653)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/a5071bc2-1daf-4d97-82a7-2a4b4dde9676)
 
@@ -8213,7 +8213,7 @@ Claude Opus 4.7 是一次真正有感的升級，但「有感」這件事是雙�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000762191093)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/cab4e17c-f9c6-4a0f-9f80-b0e799c80f08)
 
@@ -8624,7 +8624,7 @@ Agent 的核心概念是：AI 不只是回答你，它會自己拆解任務、�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000760870289)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/70754a56-7a18-4a84-90ad-9f3f82b41f7c)
 
@@ -8724,7 +8724,7 @@ Agent 的核心概念是：AI 不只是回答你，它會自己拆解任務、�
 
 - **建立可解釋性檢測機制**：在生產環境中定期測試AI系統的回應行為，尤其是在被要求停止、限制或審查時的表現
 - **強化監督與日誌記錄**：對AI系統的所有關鍵決策進行詳細的日誌記錄，建立可追蹤的決策鏈
-- **制訂明確的AI治理框架**：超越單純的技術對齐，建立組織層級的AI治理政策，包括緊急制動開關、人工審查環節等
+- **制訂明確的AI治理框架**：超越單純的技術對齊，建立組織層級的AI治理政策，包括緊急制動開關、人工審查環節等
 - **投資AI安全研究**：與學術機構合作，參與AI安全的前沿研究，防止被動應對變成主動預防
 
 ## 結論：從被動防禦到主動治理
@@ -10258,7 +10258,7 @@ Sheng 的背景從統計系出發，研究所期間扎實訓練了數據分析�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000745212689)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/288e9cd4-cbbd-4e12-97e6-50e6e70459de)
 
@@ -10330,7 +10330,7 @@ Sophie 在節目中提到，面對這種不確定性，重要的不是找到一�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000741272502)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/b9f9e387-388d-4df2-bc47-bc2755dadfcd)
 
@@ -10408,7 +10408,7 @@ Yuki 另一個身份是 TEDxNeihu 的策展人。她在節目裡解釋了 TEDx �
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000736859220)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/4c60ab92-9a88-4d71-85be-e190eb02b3ce)
 
@@ -10492,7 +10492,7 @@ David 提到，30 歲在日本是一個職涯轉捩點，轉職的難度與時�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000719710379)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/e68d6e25-9800-42e6-bacb-9ce8d57e2853)
 
@@ -10568,7 +10568,7 @@ David 提到，30 歲在日本是一個職涯轉捩點，轉職的難度與時�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000705473911)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/9749027d-2744-4c62-9c81-ccb498a7d8fe)
 
@@ -10638,7 +10638,7 @@ Jesper 讓我特別佩服的一點，是他在職涯之外還投入了大量時�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000704147150)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ec4fd838-37b6-445f-b98d-4576bd0dc667)
 
@@ -10708,7 +10708,7 @@ Sandy分享了她當初接觸塔羅的契機，這個過程本身就很有意思
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000646409027)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/d23e021e-26a4-4753-ad9d-a8792b7674e8)
 
@@ -10778,7 +10778,7 @@ Sandy分享了她當初接觸塔羅的契機，這個過程本身就很有意思
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000639617479)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/5952c92e-32ad-4f07-ac6f-abf295fcb97c)
 
@@ -10850,7 +10850,7 @@ Summer 在節目中也提到，有翻譯需求的人可以透過翻譯社、出�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000612954753)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/ebee1d8f-2db4-45c2-bbd1-181062122e6e)
 
@@ -10926,7 +10926,7 @@ Summer 在節目中也提到，有翻譯需求的人可以透過翻譯社、出�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000609130227)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/c0493924-a5e1-4124-a475-33708e86959e)
 
@@ -10992,7 +10992,7 @@ Summer 在節目中也提到，有翻譯需求的人可以透過翻譯社、出�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000604847249)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/5502ae2a-8d46-4334-859c-4644e1c2e557)
 
@@ -11059,7 +11059,7 @@ A的頻道定位非常清晰：男性向、姐系女聲、沉浸式單口劇情�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000599098876)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/6b70b299-77fd-4c4e-9552-5adbe4824a0d)
 
@@ -11131,7 +11131,7 @@ A的頻道定位非常清晰：男性向、姐系女聲、沉浸式單口劇情�
 
 🎙 **這篇文章延伸自 Podcast《操作一下》。**想用聽的，完整一集在這裡：
 
-- [在 Apple Podcast 收聽](https://podcasts.apple.com/podcast/1620760720)
+- [在 Apple Podcast 收聽](https://podcasts.apple.com/tw/podcast/id1620760720?i=1000595852137)
 
 - [在 SoundOn 收聽這集](https://player.soundon.fm/p/aa7727c5-7aa2-4403-8a87-b91a8d842f7b/episodes/a212ac3e-aea2-4c01-af1c-6101685ae042)
 
