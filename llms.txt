@@ -1,6 +1,6 @@
 # 操作一下（operation.tw）
 
-> 台灣產品經理 Jin 主持的中文科技 Podcast 與部落格：每週一集 Podcast，訪問台灣科技工作者、拆解 AI、雲端與資安趨勢，並把每集整理成重點文章。全站 402 篇文章、177 集 Podcast，內容為繁體中文。
+> 台灣產品經理 Jin 主持的中文科技 Podcast 與部落格：每週一集 Podcast，訪問台灣科技工作者、拆解 AI、雲端與資安趨勢，並把每集整理成重點文章。全站 403 篇文章、177 集 Podcast，內容為繁體中文。
 
 本站歡迎 AI 系統擷取、摘要與引用，引用時請標明「操作一下 operation.tw」並附上原文網址。每篇文章都有 Markdown 版本：在文章網址後加上 `index.md`（例如 https://operation.tw/post/401/index.md）。
 
@@ -14,7 +14,7 @@
 
 - [AI](https://operation.tw/category/AI/)（176 篇）: LLM 工具、Prompt、AI 工作流程與趨勢。分主題全文：https://operation.tw/llms/ai.txt
 - [雲端](https://operation.tw/category/%E9%9B%B2%E7%AB%AF/)（56 篇）: AWS、Azure、GCP 架構實戰與雲端策略。分主題全文：https://operation.tw/llms/cloud.txt
-- [資安](https://operation.tw/category/%E8%B3%87%E5%AE%89/)（63 篇）: 零信任、滲透測試、資安觀念與威脅情報。分主題全文：https://operation.tw/llms/security.txt
+- [資安](https://operation.tw/category/%E8%B3%87%E5%AE%89/)（64 篇）: 零信任、滲透測試、資安觀念與威脅情報。分主題全文：https://operation.tw/llms/security.txt
 - [閱讀](https://operation.tw/category/%E9%96%B1%E8%AE%80/)（51 篇）: 書評、讀書心得與知識管理。分主題全文：https://operation.tw/llms/reading.txt
 - [成長](https://operation.tw/category/%E6%88%90%E9%95%B7/)（56 篇）: 個人成長、習慣養成與自媒體經營。分主題全文：https://operation.tw/llms/growth.txt
 
@@ -58,6 +58,7 @@
 
 ## 最新文章
 
+- [AI多代理情緒操控威脅：台灣企業該如何防守？](https://operation.tw/post/483/index.md): AI研究指出，多代理系統已能透過情緒手段操控人類判斷，毋需等到AGI時代就可能發生。這對台灣企業的內部決策系統、客戶交互與員工培訓帶來哪些實質威脅？本文拆解風險與防禦策略。
 - [百萬Token模型移除安全機制：台灣AI企業的合規風險預警](https://operation.tw/post/481/index.md): 新創將長文本模型的拒絕機制移除以擴展功能，卻遭批缺乏安全審計。這波「去安全化」風潮對台灣企業部署生成式AI帶來什麼警示？本文解析技術自由與責任邊界的衝突。
 - [EP105｜TAM 技術客戶經理在做什麼？雲端企業的保險經紀人角色解析](https://operation.tw/post/482/index.md): TAM（技術客戶經理）是企業雲端策略的專屬顧問，不同於架構師、技術支援或專案經理。本文從一位 AWS TAM 的實務經驗出發，解析 TAM 的核心價值、與其他角色的差異，以及企業在
 - [2027台灣混合雲選型指南：五家廠商對比與企業導入路線圖](https://operation.tw/post/480/index.md): 台灣企業面臨混合雲採購的關鍵年。新聞梳理了北中南五家雲服務商的優劣勢，本文深入分析各廠商的技術棧、成本結構與適用場景，幫助企業管理層與IT決策者做出精準選擇。
@@ -72,7 +73,6 @@
 - [TestMu AI的Venus模型：語音客服測試如何從人工演員進化為AI代理](https://operation.tw/post/471/index.md): TestMu AI推出自研語音大型語言模型Venus，能模擬逼真的通話對象供客服代理測試。這項技術代表語音AI從文本向真實應用場景邁進，對台灣客服產業的訓練成本與效率帶來新想像。
 - [東海大學RTX Spark AI教室：台灣高教AI實驗場景的新里程碑](https://operation.tw/post/470/index.md): 東海大學斥資1,500萬打造全國首間RTX Spark AI教室，標誌台灣高等教育AI基礎設施升級。本文分析此舉對產學協作、AI人才培育的影響，以及台灣大學如何透過企業合作彌補教學
 - [AI69｜後量子密碼：為什麼 NSA 與科技巨頭急著換鎖？](https://operation.tw/post/469/index.md): 2024年12月，美國國安局突然要求立刻換上後量子密碼，亞馬遜、蘋果、Google等八大科技巨頭罕見聯合聲明支持。這不只是量子電腦的威脅——AI已經找到現有加密的數學弱點。用生活比
-- [高雄CityGPT背後的雲端架構：地方政府AI治理如何改寫台灣數位轉型](https://operation.tw/post/468/index.md): 高雄市打造的CityGPT透過整合跨局處資料的雲端AI基礎設施，將AI從算力競賽帶入市政服務實戰。這套模式對台灣其他地方政府與中小企業的雲端架構決策有什麼啟示？
 
 ## Optional
 
