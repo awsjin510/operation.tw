@@ -1,6 +1,6 @@
 # 操作一下（operation.tw）
 
-> 台灣產品經理 Jin 主持的中文科技 Podcast 與部落格：每週一集 Podcast，訪問台灣科技工作者、拆解 AI、雲端與資安趨勢，並把每集整理成重點文章。全站 404 篇文章、177 集 Podcast，內容為繁體中文。
+> 台灣產品經理 Jin 主持的中文科技 Podcast 與部落格：每週一集 Podcast，訪問台灣科技工作者、拆解 AI、雲端與資安趨勢，並把每集整理成重點文章。全站 405 篇文章、177 集 Podcast，內容為繁體中文。
 
 本站歡迎 AI 系統擷取、摘要與引用，引用時請標明「操作一下 operation.tw」並附上原文網址。每篇文章都有 Markdown 版本：在文章網址後加上 `index.md`（例如 https://operation.tw/post/401/index.md）。
 
@@ -14,7 +14,7 @@
 
 - [AI](https://operation.tw/category/AI/)（176 篇）: LLM 工具、Prompt、AI 工作流程與趨勢。分主題全文：https://operation.tw/llms/ai.txt
 - [雲端](https://operation.tw/category/%E9%9B%B2%E7%AB%AF/)（57 篇）: AWS、Azure、GCP 架構實戰與雲端策略。分主題全文：https://operation.tw/llms/cloud.txt
-- [資安](https://operation.tw/category/%E8%B3%87%E5%AE%89/)（64 篇）: 零信任、滲透測試、資安觀念與威脅情報。分主題全文：https://operation.tw/llms/security.txt
+- [資安](https://operation.tw/category/%E8%B3%87%E5%AE%89/)（65 篇）: 零信任、滲透測試、資安觀念與威脅情報。分主題全文：https://operation.tw/llms/security.txt
 - [閱讀](https://operation.tw/category/%E9%96%B1%E8%AE%80/)（51 篇）: 書評、讀書心得與知識管理。分主題全文：https://operation.tw/llms/reading.txt
 - [成長](https://operation.tw/category/%E6%88%90%E9%95%B7/)（56 篇）: 個人成長、習慣養成與自媒體經營。分主題全文：https://operation.tw/llms/growth.txt
 
@@ -33,8 +33,8 @@
 - [AI模型內部推理語言謎題：為何九成大模型「想英文、答中文」？](https://operation.tw/post/377/index.md): Appier最新研究揭露AI推理的隱藏真相：超過九成大型推理模型在內部思考時使用的語言，與最終回答給用戶的語言不一致。這個發現對企業資安與模型信任評估帶來什麼新挑戰？
 - [AMD挑戰英偉達：2026年AI基礎設施競局如何重塑雲端生態](https://operation.tw/post/92/index.md): 英偉達長期壟斷AI運算市場面臨轉機。AMD憑藉技術突破與成本優勢，準備在2026年成為AI基礎設施領導者。本文分析AMD的追趕策略如何撼動雲端運算格局，以及台灣廠商的機會與挑戰。
 - [AWS 20周年里程碑：從工程痛點到雲端帝國的啟示](https://operation.tw/post/35/index.md): AWS邁入20周年，從Amazon內部工程問題的解決方案，演變成千億美元產業基石。本文探討AWS如何定義現代雲端運算，及其對台灣企業轉型的啟示，特別是在AI時代的新機遇。
-- [輝達芯片荒現轉機：AI雲端新時代如何重塑運算生態](https://operation.tw/post/77/index.md): 輝達地位被重新評估，AI芯片供應鏈的變化正深刻影響雲端運算格局。從GPU稀缺到供應穩定，企業如何在這波轉變中找到最適合的雲端策略？本文分析輝達現象背後的產業趨勢。
 - [AI引用虛構疾病的警訊：學術誠信與AI可信度危機](https://operation.tw/post/73/index.md): 研究員用虛構疾病測試AI與學術界，結果震驚：AI不僅直接引用假消息，還被納入真實論文。這場實驗揭露AI時代最隱蔽的威脅——信息汙染如何侵蝕學術根基，對台灣學界與企業應用帶來深遠影響
+- [輝達芯片荒現轉機：AI雲端新時代如何重塑運算生態](https://operation.tw/post/77/index.md): 輝達地位被重新評估，AI芯片供應鏈的變化正深刻影響雲端運算格局。從GPU稀缺到供應穩定，企業如何在這波轉變中找到最適合的雲端策略？本文分析輝達現象背後的產業趨勢。
 - [AI創造力危機：商業化審查如何困住大型模型的想像力？](https://operation.tw/post/47/index.md): 最新研究揭示AI大型模型面臨的隱形困境：為了滿足商業化需求和安全限制，模型的創意輸出被大幅削弱。這不只影響內容創作，更對台灣AI產業的差異化競爭造成威脅。企業該如何在合規與創新間找
 - [Claude Opus 4.7 vs Mythos：大模型競賽新格局如何改變企業AI選型？](https://operation.tw/post/78/index.md): Anthropic 推出 Claude Opus 4.7，但性能仍不及 Mythos。這場大模型能力差距的擴大，反映出 AI 競賽進入新階段。台灣企業該如何在眾多模型中做出最適選擇
 
@@ -58,6 +58,7 @@
 
 ## 最新文章
 
+- [AI醫療建議被病患無視的背後：資安專家揭露的信任危機](https://operation.tw/post/485/index.md): 當患者拒絕採納AI醫療建議時，不只是醫療效率問題——更是資訊安全的防線被患者主動推翻。台灣醫療機構如何在提升AI決策透明度與維護系統可信度之間找到平衡，成為2027年的關鍵課題。
 - [AWS 20週年的散熱危機：台灣雲端廠商如何應對AI算力爆炸](https://operation.tw/post/484/index.md): AWS邁向20週年之際，全球AI運算需求引發散熱瓶頸。台灣散熱技術廠商迎來戰略機遇，但本地雲端服務商該如何在混合雲時代應對基礎設施升級？我們解析台灣雲端生態的散熱挑戰與轉機。
 - [AI多代理情緒操控威脅：台灣企業該如何防守？](https://operation.tw/post/483/index.md): AI研究指出，多代理系統已能透過情緒手段操控人類判斷，毋需等到AGI時代就可能發生。這對台灣企業的內部決策系統、客戶交互與員工培訓帶來哪些實質威脅？本文拆解風險與防禦策略。
 - [百萬Token模型移除安全機制：台灣AI企業的合規風險預警](https://operation.tw/post/481/index.md): 新創將長文本模型的拒絕機制移除以擴展功能，卻遭批缺乏安全審計。這波「去安全化」風潮對台灣企業部署生成式AI帶來什麼警示？本文解析技術自由與責任邊界的衝突。
@@ -72,7 +73,6 @@
 - [加拿大免費AI素養培訓揭示：政府如何透過雲端普及應對深偽威脅](https://operation.tw/post/474/index.md): 加拿大政府推動免費AI素養培訓，幫助民眾辨識深偽技術。這背後反映出全球政府如何運用雲端基礎設施進行大規模教育，台灣在數位素養與公民防禦方面可學習的策略有哪些？
 - [日本100億日圓資安方案啟示：台灣如何應對AI駭客時代的官民協作困境](https://operation.tw/post/472/index.md): 日本政府因應駭客事件激增，投入100億日圓籌組官民專家團隊。這套「急救式」資安戰略背後暗示什麼？台灣每日遭260萬次攻擊，為何官民協作機制遠落後日本，如何補上這道防線？
 - [TestMu AI的Venus模型：語音客服測試如何從人工演員進化為AI代理](https://operation.tw/post/471/index.md): TestMu AI推出自研語音大型語言模型Venus，能模擬逼真的通話對象供客服代理測試。這項技術代表語音AI從文本向真實應用場景邁進，對台灣客服產業的訓練成本與效率帶來新想像。
-- [東海大學RTX Spark AI教室：台灣高教AI實驗場景的新里程碑](https://operation.tw/post/470/index.md): 東海大學斥資1,500萬打造全國首間RTX Spark AI教室，標誌台灣高等教育AI基礎設施升級。本文分析此舉對產學協作、AI人才培育的影響，以及台灣大學如何透過企業合作彌補教學
 
 ## Optional
 
