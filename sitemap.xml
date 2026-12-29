@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://operation.tw/category/%E9%96%B1%E8%AE%80/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -66,6 +66,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://operation.tw/images/posts/post-485.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://operation.tw/post/486/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://operation.tw/images/posts/post-486.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://operation.tw/post/484/</loc>
